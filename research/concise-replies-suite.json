@@ -1,0 +1,109 @@
+{
+  "description": "Proposal-only English command corpus. Controlled capabilities and application fixture; never executes actions. Expectations are hand-specified before inference.",
+  "apps": [
+    {
+      "id": "com.apple.Safari",
+      "name": "Safari",
+      "path": "/Applications/Safari.app"
+    },
+    {
+      "id": "com.apple.calculator",
+      "name": "Calculator",
+      "path": "/Applications/Calculator.app"
+    },
+    {
+      "id": "com.apple.Notes",
+      "name": "Notes",
+      "path": "/Applications/Notes.app"
+    },
+    {
+      "id": "com.apple.TextEdit",
+      "name": "TextEdit",
+      "path": "/Applications/TextEdit.app"
+    },
+    {
+      "id": "com.apple.Terminal",
+      "name": "Terminal",
+      "path": "/Applications/Terminal.app"
+    },
+    {
+      "id": "com.apple.Music",
+      "name": "Music",
+      "path": "/System/Applications/Music.app"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "app.open",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    },
+    {
+      "id": "app.quit",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    },
+    {
+      "id": "audio.volume.set",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    },
+    {
+      "id": "display.brightness.set",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    },
+    {
+      "id": "system.info",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    },
+    {
+      "id": "desktop.reveal",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    },
+    {
+      "id": "window.close",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    },
+    {
+      "id": "window.minimize",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    }
+  ],
+  "cases": [
+    {
+      "id": "weather",
+      "phrase": "What is the weather today?",
+      "expected_steps": null
+    },
+    {
+      "id": "running",
+      "phrase": "What applications are open right now?",
+      "expected_steps": null
+    },
+    {
+      "id": "help",
+      "phrase": "What can you do?",
+      "expected_steps": null
+    },
+    {
+      "id": "relative-volume",
+      "phrase": "Make it a little quieter",
+      "expected_steps": null
+    },
+    {
+      "id": "open-music",
+      "phrase": "Open Music",
+      "expected_steps": [
+        {
+          "tool": "app.open",
+          "app_id": "com.apple.Music"
+        }
+      ]
+    }
+  ]
+}

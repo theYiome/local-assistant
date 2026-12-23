@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-10-22",
+  "installed_path": "~/Applications/Local Assistant.app/Contents/MacOS/local-assistant-desktop",
+  "sha256": "7adb9e9d19c986ce612a3da175c9304199ab6a866473d7c1811f085b4ec20c8b",
+  "matches_packaged_binary": true,
+  "rust_tests_passed": 59,
+  "launcher_tests_passed": 3,
+  "command_regression_cases_passed": 52,
+  "wake_listening_restored": true
+}

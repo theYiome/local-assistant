@@ -1,0 +1,67 @@
+{
+  "apps": 91,
+  "capabilities": [
+    {
+      "reason": "",
+      "id": "app.open",
+      "availability": "available"
+    },
+    {
+      "availability": "available",
+      "reason": "",
+      "id": "app.quit"
+    },
+    {
+      "availability": "available",
+      "id": "audio.volume.set",
+      "reason": ""
+    },
+    {
+      "reason": "Built-in display; undocumented DisplayServices adapter.",
+      "availability": "available",
+      "id": "display.brightness.set"
+    },
+    {
+      "reason": "Accessibility permission required.",
+      "availability": "permission_required",
+      "id": "desktop.reveal"
+    },
+    {
+      "reason": "Accessibility permission required.",
+      "id": "window.close",
+      "availability": "permission_required"
+    },
+    {
+      "reason": "Accessibility permission required.",
+      "id": "window.minimize",
+      "availability": "permission_required"
+    },
+    {
+      "id": "system.info",
+      "reason": "",
+      "availability": "available"
+    },
+    {
+      "reason": "English on-device recognition; permission requested on first use.",
+      "id": "voice.push_to_talk",
+      "availability": "available"
+    },
+    {
+      "availability": "unsupported",
+      "reason": "Wake-word listening is a later milestone.",
+      "id": "voice.wake_word"
+    },
+    {
+      "id": "siri.app_intents",
+      "availability": "unsupported",
+      "reason": "App Intents packaging is not included in this first prototype."
+    }
+  ],
+  "system_info": "Version 27.2 (Build 26B118). 10 CPU cores, 16 GB memory. 91 applications discovered.",
+  "latency_ms": {
+    "cold_catalog": 425.64,
+    "cached_catalog": 0.34,
+    "system_info": 0.46
+  },
+  "checks": "catalog paths and IDs, persistent RPC, system information, invalid tool/percentage/app/method rejection"
+}

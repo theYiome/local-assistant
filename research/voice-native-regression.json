@@ -1,0 +1,72 @@
+{
+  "apps": 91,
+  "capabilities": [
+    {
+      "id": "app.open",
+      "availability": "available",
+      "reason": ""
+    },
+    {
+      "availability": "available",
+      "reason": "",
+      "id": "app.quit"
+    },
+    {
+      "reason": "",
+      "id": "audio.volume.set",
+      "availability": "available"
+    },
+    {
+      "availability": "available",
+      "id": "display.brightness.set",
+      "reason": "Built-in display; undocumented DisplayServices adapter."
+    },
+    {
+      "availability": "unsupported",
+      "id": "desktop.reveal",
+      "reason": "Configure a Show Desktop keyboard shortcut in macOS first."
+    },
+    {
+      "reason": "Uses the last external application's focused window.",
+      "id": "window.close",
+      "availability": "available"
+    },
+    {
+      "availability": "available",
+      "reason": "Uses the last external application's focused window.",
+      "id": "window.minimize"
+    },
+    {
+      "reason": "",
+      "availability": "available",
+      "id": "system.info"
+    },
+    {
+      "availability": "permission_required",
+      "reason": "English, on-device. Requires Microphone and Speech Recognition.",
+      "id": "voice.push_to_talk"
+    },
+    {
+      "id": "voice.wake_word",
+      "availability": "available",
+      "reason": "Local speech-gated Apple recognition for Mimi; Sherpa-ONNX for Lulu. Enable in Voice settings."
+    },
+    {
+      "id": "siri.app_intents",
+      "availability": "unsupported",
+      "reason": "App Intents packaging is not included in this first prototype."
+    }
+  ],
+  "permissions": {
+    "speech": "not_determined",
+    "accessibility": "authorized",
+    "microphone": "authorized"
+  },
+  "system_info": "Version 27.2 (Build 26B118). 10 CPU cores, 16 GB memory. 91 applications discovered.",
+  "latency_ms": {
+    "cold_catalog": 157.91,
+    "cached_catalog": 10.72,
+    "system_info": 0.57
+  },
+  "checks": "catalog paths and IDs, persistent RPC, system information, permission states, invalid tool/percentage/app/method/privacy target rejection; voice off/mute, devices, invalid wake/cue rejection and stale-result isolation"
+}

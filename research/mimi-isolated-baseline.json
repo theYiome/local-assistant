@@ -1,0 +1,134 @@
+{
+  "date": "2026-10-20",
+  "kind": "isolated synthesized keyword before/after idle; existing Sherpa detector",
+  "results": [
+    {
+      "duration_seconds": 3.1523125,
+      "file": "Samantha-150-isolated-Mimi-0.5.wav",
+      "max_chunk_ms": 3.842949867248535,
+      "phrase": "Mimi",
+      "processing_seconds": 0.036219000816345215,
+      "vad_speech_chunks": 28,
+      "wake_positions_seconds": []
+    },
+    {
+      "duration_seconds": 12.6523125,
+      "file": "Samantha-150-isolated-Mimi-10.wav",
+      "max_chunk_ms": 3.887057304382324,
+      "phrase": "Mimi",
+      "processing_seconds": 0.14106297492980957,
+      "vad_speech_chunks": 27,
+      "wake_positions_seconds": [
+        10.72
+      ]
+    },
+    {
+      "duration_seconds": 3.0515,
+      "file": "Samantha-190-isolated-Mimi-0.5.wav",
+      "max_chunk_ms": 3.67891788482666,
+      "phrase": "Mimi",
+      "processing_seconds": 0.03444194793701172,
+      "vad_speech_chunks": 27,
+      "wake_positions_seconds": [
+        1.12
+      ]
+    },
+    {
+      "duration_seconds": 12.5515,
+      "file": "Samantha-190-isolated-Mimi-10.wav",
+      "max_chunk_ms": 3.77500057220459,
+      "phrase": "Mimi",
+      "processing_seconds": 0.13828694820404053,
+      "vad_speech_chunks": 24,
+      "wake_positions_seconds": [
+        10.72
+      ]
+    },
+    {
+      "duration_seconds": 2.984125,
+      "file": "Samantha-230-isolated-Mimi-0.5.wav",
+      "max_chunk_ms": 4.188060760498047,
+      "phrase": "Mimi",
+      "processing_seconds": 0.03236401081085205,
+      "vad_speech_chunks": 25,
+      "wake_positions_seconds": [
+        1.12
+      ]
+    },
+    {
+      "duration_seconds": 12.484125,
+      "file": "Samantha-230-isolated-Mimi-10.wav",
+      "max_chunk_ms": 3.863096237182617,
+      "phrase": "Mimi",
+      "processing_seconds": 0.14367902278900146,
+      "vad_speech_chunks": 23,
+      "wake_positions_seconds": [
+        10.72
+      ]
+    },
+    {
+      "duration_seconds": 3.2100625,
+      "file": "Daniel-150-isolated-Mimi-0.5.wav",
+      "max_chunk_ms": 3.7358999252319336,
+      "phrase": "Mimi",
+      "processing_seconds": 0.03542506694793701,
+      "vad_speech_chunks": 31,
+      "wake_positions_seconds": [
+        1.44
+      ]
+    },
+    {
+      "duration_seconds": 12.7100625,
+      "file": "Daniel-150-isolated-Mimi-10.wav",
+      "max_chunk_ms": 3.8139820098876953,
+      "phrase": "Mimi",
+      "processing_seconds": 0.141698956489563,
+      "vad_speech_chunks": 31,
+      "wake_positions_seconds": [
+        10.72
+      ]
+    },
+    {
+      "duration_seconds": 3.10725,
+      "file": "Daniel-190-isolated-Mimi-0.5.wav",
+      "max_chunk_ms": 3.7729740142822266,
+      "phrase": "Mimi",
+      "processing_seconds": 0.03540301322937012,
+      "vad_speech_chunks": 28,
+      "wake_positions_seconds": [
+        1.12
+      ]
+    },
+    {
+      "duration_seconds": 12.60725,
+      "file": "Daniel-190-isolated-Mimi-10.wav",
+      "max_chunk_ms": 3.7810802459716797,
+      "phrase": "Mimi",
+      "processing_seconds": 0.14065706729888916,
+      "vad_speech_chunks": 28,
+      "wake_positions_seconds": []
+    },
+    {
+      "duration_seconds": 3.0273125,
+      "file": "Daniel-230-isolated-Mimi-0.5.wav",
+      "max_chunk_ms": 3.769040107727051,
+      "phrase": "Mimi",
+      "processing_seconds": 0.03158402442932129,
+      "vad_speech_chunks": 27,
+      "wake_positions_seconds": [
+        1.12
+      ]
+    },
+    {
+      "duration_seconds": 12.5273125,
+      "file": "Daniel-230-isolated-Mimi-10.wav",
+      "max_chunk_ms": 3.710031509399414,
+      "phrase": "Mimi",
+      "processing_seconds": 0.14024901390075684,
+      "vad_speech_chunks": 26,
+      "wake_positions_seconds": [
+        10.72
+      ]
+    }
+  ]
+}

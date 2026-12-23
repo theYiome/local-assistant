@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>NSMicrophoneUsageDescription</key><string>Listen for a wake phrase and commands when you enable listening, or use push-to-talk.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>Transcribe your commands locally on this Mac.</string>
+<key>NSAppleEventsUsageDescription</key><string>Run the system controls you request.</string>
+<key>NSCalendarsFullAccessUsageDescription</key><string>Read your agenda and create events you review in Local Assistant.</string>
+</dict></plist>

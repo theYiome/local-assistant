@@ -1,0 +1,36 @@
+{
+  "date": "2026-10-20",
+  "state": "signed, installed, armed; continuous commands and permission retention checked",
+  "changes": [
+    "wake on first partial prefix",
+    "same recognizer continues through command",
+    "final commands only dispatch",
+    "Mimi / me me / mi mi prefix spellings",
+    "350 ms silence endpoint",
+    "bounded wake-only continuation and audio fallback",
+    "persistent local certificate setup and shared native/Tauri build identity",
+    "120 ms cancellable endpoint grace and full rolling-buffer replay/VAD seeding for final-only wake fallback"
+  ],
+  "checks": {
+    "rust_tests": 35,
+    "launcher_tests": 2,
+    "typescript": "passed",
+    "clippy": "passed",
+    "native_speech_lifecycle": "passed; single decoder and early cue, final-only command, timeout/late final/mute/duplicate isolation",
+    "dsp": "900 accelerated seconds passed",
+    "vad_worker": "49163 delivered frames, zero drops",
+    "tts_lifecycle": "passed",
+    "bundle": "40.56 MiB; deep strict signature/runtime/audio entitlements passed",
+    "persistent_signing": "two changed binary probes share original certificate requirement; passed",
+    "live_continuous": "230 wpm passes with early partial wake; 270 wpm passes through buffered wake-only final fallback",
+    "permission_retention": "changed app and native helper retain Microphone and Speech Recognition grants",
+    "quit": "host, microphone helper, owned loaded Ollama exited"
+  },
+  "pending": [],
+  "limits": [
+    "Small synthesized speaker-to-microphone sample, not a human accuracy or end-to-end latency benchmark.",
+    "Window Control remains denied; its permission retention was not tested.",
+    "First-result-final fallback can acknowledge later than the normal partial path."
+  ],
+  "verified_date": "2026-10-21"
+}

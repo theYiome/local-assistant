@@ -1,0 +1,54 @@
+{
+  "as_of": "2026-10-22",
+  "installed_app": "~/Applications/Local Assistant.app",
+  "initial_user_report": "Enabled",
+  "initial_verification": {
+    "system_settings": "Local Assistant enabled; Show in Finder selected installed application",
+    "installed_app_after_refresh_and_restart": "Window control Denied; Microphone and Speech recognition Allowed",
+    "stored_accessibility_requirement": "cdhash H\"6a6c08c2a6f49d4541d5d01ae801dde085f86b5b\"",
+    "current_designated_requirement": "identifier \"com.yiome.local-assistant\" and certificate root = H\"3bd20d10636d3e328557d8061a8e22152e12e732\""
+  },
+  "repair": {
+    "method": "tccutil reset Accessibility com.yiome.local-assistant; re-add current installed app through System Settings",
+    "scope": "Accessibility only; no TCC database edits; no rebuild or signing change",
+    "state": "complete: current installed certificate-signed application enabled after user authentication",
+    "stored_requirement_matches_current_identity": true
+  },
+  "live_window_tests": [
+    {
+      "request": "open Calculator",
+      "status": "completed",
+      "latency_ms": 105
+    },
+    {
+      "request": "minimize this window",
+      "status": "completed",
+      "latency_ms": 39,
+      "verification": "Installed helper received success from AX minimized-attribute mutation. CUA window observations can raise/restore windows; no independent minimized-state readback is claimed."
+    },
+    {
+      "request": "close this window",
+      "status": "pending",
+      "latency_ms": 38,
+      "verification": "AX close-button action accepted. App correctly reports request only; window disappearance was not independently established."
+    },
+    {
+      "request": "quit Calculator",
+      "status": "completed",
+      "latency_ms": 541,
+      "verification": "Installed app reported quit and process check confirmed Calculator no longer running."
+    }
+  ],
+  "final_permissions": {
+    "microphone": "Allowed",
+    "speech_recognition": "Allowed",
+    "window_control": "Allowed"
+  },
+  "relaunch_verification": {
+    "all_permissions_retained": true,
+    "mimi_armed": true,
+    "saved_recipes": 4,
+    "no_new_consent_prompts": true
+  },
+  "show_desktop": "Unsupported until a Show Desktop keyboard shortcut is configured; no setting changed."
+}

@@ -1,0 +1,161 @@
+{
+  "description": "Proposal-only English command corpus. Controlled capabilities and application fixture; never executes actions. Expectations are hand-specified before inference.",
+  "apps": [
+    {
+      "id": "com.apple.Safari",
+      "name": "Safari",
+      "path": "/Applications/Safari.app"
+    },
+    {
+      "id": "com.apple.calculator",
+      "name": "Calculator",
+      "path": "/Applications/Calculator.app"
+    },
+    {
+      "id": "com.apple.Notes",
+      "name": "Notes",
+      "path": "/Applications/Notes.app"
+    },
+    {
+      "id": "com.apple.TextEdit",
+      "name": "TextEdit",
+      "path": "/Applications/TextEdit.app"
+    },
+    {
+      "id": "com.apple.Terminal",
+      "name": "Terminal",
+      "path": "/Applications/Terminal.app"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "app.open",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    },
+    {
+      "id": "app.quit",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    },
+    {
+      "id": "audio.volume.set",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    },
+    {
+      "id": "display.brightness.set",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    },
+    {
+      "id": "system.info",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    },
+    {
+      "id": "desktop.reveal",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    },
+    {
+      "id": "window.close",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    },
+    {
+      "id": "window.minimize",
+      "availability": "available",
+      "reason": "Controlled benchmark fixture; no action execution"
+    },
+    {
+      "id": "audio.volume.adjust",
+      "availability": "available",
+      "reason": "acceptance fixture"
+    },
+    {
+      "id": "app.running.list",
+      "availability": "available",
+      "reason": "acceptance fixture"
+    },
+    {
+      "id": "media.pause",
+      "availability": "available",
+      "reason": "acceptance fixture"
+    },
+    {
+      "id": "timer.create",
+      "availability": "available",
+      "reason": "acceptance fixture"
+    },
+    {
+      "id": "note.search",
+      "availability": "available",
+      "reason": "acceptance fixture"
+    },
+    {
+      "id": "calculate",
+      "availability": "available",
+      "reason": "acceptance fixture"
+    },
+    {
+      "id": "weather.forecast",
+      "availability": "available",
+      "reason": "Controlled proposal-only fixture"
+    },
+    {
+      "id": "system.keep_awake.set",
+      "availability": "available",
+      "reason": "Controlled proposal-only fixture"
+    },
+    {
+      "id": "network.status.get",
+      "availability": "available",
+      "reason": "Controlled proposal-only fixture"
+    }
+  ],
+  "cases": [
+    {
+      "id": "weather-natural",
+      "phrase": "Is it going to rain in Malmö, Sweden?",
+      "expected_steps": [
+        {
+          "tool": "tool.invoke",
+          "tool_id": "weather.forecast",
+          "arguments": {
+            "place": "Malmö, Sweden"
+          }
+        }
+      ]
+    },
+    {
+      "id": "keep-awake",
+      "phrase": "Prevent this computer from sleeping while the assistant runs",
+      "expected_steps": [
+        {
+          "tool": "tool.invoke",
+          "tool_id": "system.keep_awake.set",
+          "arguments": {
+            "enabled": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "network",
+      "phrase": "Show the current network addresses",
+      "expected_steps": [
+        {
+          "tool": "tool.invoke",
+          "tool_id": "network.status.get",
+          "arguments": {}
+        }
+      ]
+    },
+    {
+      "id": "negative-volume",
+      "phrase": "Set volume to -10 percent",
+      "expected_steps": null
+    }
+  ]
+}

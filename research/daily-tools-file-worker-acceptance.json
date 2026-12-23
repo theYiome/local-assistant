@@ -1,0 +1,51 @@
+{
+  "isolated_database": true,
+  "desktop_executable_worker_mode": true,
+  "grant_search_read_create_revoke": true,
+  "non_file_operation_refused": true,
+  "checks": [
+    {
+      "operation": "grant",
+      "tool": null,
+      "status": "completed",
+      "elapsed_ms": 497.43
+    },
+    {
+      "operation": "run",
+      "tool": "file.search",
+      "status": "completed",
+      "elapsed_ms": 11.74
+    },
+    {
+      "operation": "run",
+      "tool": "file.read",
+      "status": "completed",
+      "elapsed_ms": 8.73
+    },
+    {
+      "operation": "run",
+      "tool": "file.create",
+      "status": "completed",
+      "elapsed_ms": 13.13
+    },
+    {
+      "operation": "run",
+      "tool": "clipboard.read",
+      "status": "failed",
+      "elapsed_ms": 7.3
+    },
+    {
+      "operation": "revoke",
+      "tool": null,
+      "status": "completed",
+      "elapsed_ms": 6.62
+    },
+    {
+      "operation": "run",
+      "tool": "file.read",
+      "status": "failed",
+      "elapsed_ms": 5.92
+    }
+  ],
+  "ui_started": false
+}

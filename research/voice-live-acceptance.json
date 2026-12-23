@@ -1,0 +1,61 @@
+{
+  "date": "2026-10-20",
+  "app": "~/Applications/Local Assistant.app",
+  "method": "Synthesized speech from macOS say/afplay through laptop speakers into actual microphone; installed app UI and persisted execution results. No ambient audio saved.",
+  "permissions": {
+    "microphone": "allowed",
+    "speech_recognition": "allowed",
+    "window_control": "denied"
+  },
+  "checks": {
+    "live_builtin_commands": [
+      {
+        "id": "C810DD64-99BB-494D-AD1B-8A60766048B3",
+        "phrase": "system info",
+        "route": "builtin",
+        "success": true,
+        "detail": "Version 27.2 (Build 26B118). 10 CPU cores, 16 GB memory. 91 applications discovered.",
+        "elapsed_ms": 6,
+        "at": 1792522519318
+      },
+      {
+        "id": "2ECF5E1B-5BE8-4245-9D81-190720990EC4",
+        "phrase": "Quit calculator",
+        "route": "builtin",
+        "success": true,
+        "detail": "Quit Calculator.",
+        "elapsed_ms": 525,
+        "at": 1792522117167
+      },
+      {
+        "id": "B7874BAA-C522-4459-BC38-40D50303EA94",
+        "phrase": "open Calculator",
+        "route": "builtin",
+        "success": true,
+        "detail": "Opened Calculator.",
+        "elapsed_ms": 92,
+        "at": 1792522061463
+      },
+      {
+        "id": "C08C47D1-FCAA-4F9E-9AB1-4880CF3E7357",
+        "phrase": "system info",
+        "route": "builtin",
+        "success": true,
+        "detail": "Version 27.2 (Build 26B118). 10 CPU cores, 16 GB memory. 91 applications discovered.",
+        "elapsed_ms": 7,
+        "at": 1792522032489
+      }
+    ],
+    "mute": "Acoustic system-info trial ignored while off; history unchanged.",
+    "tts": "Initial callback-state bug reproduced; fixed build entered suspended during playback and returned to armed.",
+    "failure": "Spoken minimize this window reported permission unavailable, then rearmed.",
+    "restart": "App and helper exited; same build restored armed without new consent; spaced acoustic system info then executed.",
+    "planner_boundary": "Two imperfect Hey system info transcripts produced reviewed proposals, never auto-executed."
+  },
+  "limitations": [
+    "Several synthesized speaker-to-microphone wake misses; not a measured human accuracy benchmark.",
+    "Immediate wake-plus-command sometimes lost computer from transcript. Waiting for wake cue improved trial.",
+    "Human cue audibility/preference, far-field music/noise, physical route changes, sleep/wake and 24-hour soak not accepted."
+  ],
+  "timing_note": "elapsed_ms values are action execution timings, not speech-to-result latency."
+}

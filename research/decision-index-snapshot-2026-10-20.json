@@ -1,0 +1,157 @@
+{
+  "retrieved_at": "2026-10-20",
+  "source": "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json",
+  "generated_utc": "2026-10-20T14:13:56Z",
+  "suite": {
+    "label": "Decision Index 0.4",
+    "index_note": "The public index averages the 37 benchmarks of the 0.2.1 panel in five areas, with GSM8K rebuilt and ForecastBench retired. Each benchmark is chance-corrected first, (score - chance) / (1 - chance) clipped to 0-1, so 0 means random guessing and 100 means perfect. Every score is coverage-adjusted, so an unanswered or unsupported request counts as wrong. The headline Full score comes from private tests only; this public index is shown alongside it, and benchmarks marked + also show each model's score on the private benchmark of the same competency.",
+    "calibration_note": "32 benchmarks with a per-field right or wrong answer (ToolRet, BRIGHT and RouterBench excluded), each weighted equally; a 1-in-6 sample of requests; confidence is the probability placed on the chosen option. Rows an entrant trained on count as wrong here too.",
+    "hardware": "1 x NVIDIA RTX PRO 6000"
+  },
+  "models": [
+    {
+      "name": "Laya",
+      "url": "https://huggingface.co/convaiinnovations/laya",
+      "params": 421293830,
+      "scores": {
+        "balanced_raw": 28.26,
+        "balanced_skill": 7.21,
+        "breadth_skill": 5.97,
+        "public_skill": 6.19
+      },
+      "calibration": {
+        "ece": 0.1402,
+        "acc": 0.377,
+        "conf": 0.5172
+      }
+    },
+    {
+      "name": "LiquidAI d1-3B",
+      "url": "https://huggingface.co/LiquidAI/d1-3B",
+      "params": 3120000000,
+      "scores": {
+        "balanced_raw": 62.38,
+        "balanced_skill": 32.22,
+        "breadth_skill": 46.22,
+        "public_skill": 48.99
+      },
+      "calibration": {
+        "ece": 0.0468,
+        "acc": 0.7024,
+        "conf": 0.7492
+      }
+    },
+    {
+      "name": "LiquidAI d1-omni-600M",
+      "url": "https://huggingface.co/LiquidAI/d1-omni-600M",
+      "params": 587000000,
+      "scores": {
+        "balanced_raw": 37.58,
+        "balanced_skill": 11.46,
+        "breadth_skill": 16.11,
+        "public_skill": 17.9
+      },
+      "calibration": {
+        "ece": 0.1284,
+        "acc": 0.5298,
+        "conf": 0.6571
+      }
+    },
+    {
+      "name": "vLLM-SR d3-mini (4B)",
+      "url": "https://huggingface.co/vllm-sr/d3-mini",
+      "params": 4539265536,
+      "scores": {
+        "balanced_raw": 65.87,
+        "balanced_skill": 51.25,
+        "breadth_skill": 53.64,
+        "public_skill": 54.9
+      },
+      "calibration": {
+        "ece": 0.0561,
+        "acc": 0.7257,
+        "conf": 0.7759
+      }
+    },
+    {
+      "name": "vLLM-SR d3-nano (2B)",
+      "url": "https://huggingface.co/vllm-sr/d3-nano",
+      "params": 2213241664,
+      "scores": {
+        "balanced_raw": 56.48,
+        "balanced_skill": 34.5,
+        "breadth_skill": 40.05,
+        "public_skill": 42.22
+      },
+      "calibration": {
+        "ece": 0.112,
+        "acc": 0.6542,
+        "conf": 0.764
+      }
+    },
+    {
+      "name": "Perplexity Decider Flash v1.2 (4B)",
+      "url": "https://huggingface.co/perplexity-ai/pplx-decider-flash-v1.2",
+      "params": 4539265536,
+      "scores": {
+        "balanced_raw": 69.71,
+        "balanced_skill": 55.39,
+        "breadth_skill": 58.6,
+        "public_skill": 60.06
+      },
+      "calibration": {
+        "ece": 0.0523,
+        "acc": 0.742,
+        "conf": 0.7799
+      }
+    },
+    {
+      "name": "elephant-1 (9B)",
+      "url": "https://huggingface.co/baselabs/elephant-1",
+      "params": 9409813744,
+      "scores": {
+        "balanced_raw": 78.88,
+        "balanced_skill": 62.65,
+        "breadth_skill": 71.68,
+        "public_skill": 72.24
+      },
+      "calibration": {
+        "ece": 0.0578,
+        "acc": 0.8013,
+        "conf": 0.8571
+      }
+    },
+    {
+      "name": "OneJev1.6-4B",
+      "url": "https://huggingface.co/OmniJev/OneJev1.6-4B",
+      "params": 4539265536,
+      "scores": {
+        "balanced_raw": 71.1,
+        "balanced_skill": 49.54,
+        "breadth_skill": 60.76,
+        "public_skill": 61.95
+      },
+      "calibration": {
+        "ece": 0.025,
+        "acc": 0.7683,
+        "conf": 0.7931
+      }
+    },
+    {
+      "name": "StartLux-Decision v1.1 4B",
+      "url": "https://huggingface.co/startlux-models/StartLux-Decision-v1.1-4B-Instant",
+      "params": 4659865088,
+      "scores": {
+        "balanced_raw": 75.72,
+        "balanced_skill": 56.35,
+        "breadth_skill": 66.78,
+        "public_skill": 67.81
+      },
+      "calibration": {
+        "ece": 0.0517,
+        "acc": 0.7812,
+        "conf": 0.8329
+      }
+    }
+  ]
+}

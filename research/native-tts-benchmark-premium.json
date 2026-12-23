@@ -1,0 +1,33 @@
+{
+  "date" : "2026-10-20",
+  "note" : "PCM generation timings on this Mac, not acoustic speaker latency. Trial 0 is first use in this process, not a cold OS\/cache guarantee. Naturalness requires listening.",
+  "results" : [
+    {
+      "audio_seconds" : 2.9669841269841268,
+      "completed" : true,
+      "error" : null,
+      "file" : "output\/audio-premium\/ava-premium-0.caf",
+      "first_buffer_ms" : 907.16803073883057,
+      "first_speech_ms" : 907.16803073883057,
+      "name" : "Ava (Premium)",
+      "quality" : 3,
+      "render_ms" : 958.0390453338623,
+      "trial" : 0,
+      "voice_id" : "com.apple.voice.premium.en-US.Ava"
+    },
+    {
+      "audio_seconds" : 2.9669841269841268,
+      "completed" : true,
+      "error" : null,
+      "file" : "output\/audio-premium\/ava-premium-1.caf",
+      "first_buffer_ms" : 16.134977340698242,
+      "first_speech_ms" : 16.134977340698242,
+      "name" : "Ava (Premium)",
+      "quality" : 3,
+      "render_ms" : 52.883028984069824,
+      "trial" : 1,
+      "voice_id" : "com.apple.voice.premium.en-US.Ava"
+    }
+  ],
+  "text" : "Music is open. What would you like to play?"
+}

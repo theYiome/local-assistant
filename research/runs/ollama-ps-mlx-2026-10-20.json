@@ -1,0 +1,22 @@
+{
+  "models": [
+    {
+      "name": "qwen3.5:4b",
+      "model": "qwen3.5:4b",
+      "size": 12557981200,
+      "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+      "details": {
+        "parent_model": "",
+        "format": "safetensors",
+        "family": "",
+        "families": null,
+        "parameter_size": "",
+        "quantization_level": "nvfp4"
+      },
+      "expires_at": "2319-01-30T15:57:01.602249807+01:00",
+      "size_vram": 12557981200,
+      "context_length": 4096,
+      "runner": "mlx"
+    }
+  ]
+}

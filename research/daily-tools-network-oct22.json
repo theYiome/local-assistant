@@ -1,0 +1,124 @@
+{
+  "checks": [
+    {
+      "request_id": "weather",
+      "status": "completed",
+      "detail": "[city]: 10.2\u00b0C now; feels like 7.9\u00b0C; precipitation 0.4 mm. Tomorrow 6.1\u201314.3\u00b0C, rain probability 33%.",
+      "data": {
+        "place": {
+          "id": null,
+          "name": "[city]",
+          "latitude": 52.0,
+          "longitude": 16.0,
+          "elevation": null,
+          "feature_code": "PPLA",
+          "country_code": "PL",
+          "admin1_id": null,
+          "admin2_id": null,
+          "admin3_id": null,
+          "timezone": "Europe/Warsaw",
+          "population": null,
+          "country_id": 798544,
+          "country": "Poland",
+          "admin1": "[region]",
+          "admin2": "[city]",
+          "admin3": "[city]"
+        },
+        "forecast": {
+          "latitude": 52.0,
+          "longitude": 16.0,
+          "generationtime_ms": 0.2524852752685547,
+          "utc_offset_seconds": 7200,
+          "timezone": "Europe/Warsaw",
+          "timezone_abbreviation": "GMT+2",
+          "elevation": null,
+          "current_units": {
+            "time": "iso8601",
+            "interval": "seconds",
+            "temperature_2m": "\u00b0C",
+            "apparent_temperature": "\u00b0C",
+            "precipitation": "mm",
+            "weather_code": "wmo code"
+          },
+          "current": {
+            "time": "2026-10-22T09:30",
+            "interval": 900,
+            "temperature_2m": 10.2,
+            "apparent_temperature": 7.9,
+            "precipitation": 0.4,
+            "weather_code": 61
+          },
+          "daily_units": {
+            "time": "iso8601",
+            "temperature_2m_max": "\u00b0C",
+            "temperature_2m_min": "\u00b0C",
+            "precipitation_probability_max": "%"
+          },
+          "daily": {
+            "time": [
+              "2026-10-22",
+              "2026-10-23"
+            ],
+            "temperature_2m_max": [
+              14.1,
+              14.3
+            ],
+            "temperature_2m_min": [
+              8.5,
+              6.1
+            ],
+            "precipitation_probability_max": [
+              100,
+              33
+            ]
+          }
+        }
+      },
+      "observed_at": "2026-10-22T07:40:34.524801+00:00",
+      "verification": "structured_provider_observation",
+      "sources": [
+        {
+          "id": "6c7c4db3-1f6e-4207-a303-e405acd7a500",
+          "title": "Open-Meteo forecast",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=52.0&longitude=16.0&current=temperature_2m,apparent_temperature,precipitation,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&forecast_days=2&timezone=auto"
+        }
+      ]
+    },
+    {
+      "request_id": "currency",
+      "status": "completed",
+      "detail": "1 EUR = 4.3641 PLN, NBP reference rate dated 2026-10-21.",
+      "data": {
+        "table": "A",
+        "currency": "euro",
+        "code": "EUR",
+        "rates": [
+          {
+            "no": "205/A/NBP/2026",
+            "effectiveDate": "2026-10-21",
+            "mid": 4.3641
+          }
+        ]
+      },
+      "observed_at": "2026-10-22T07:40:34.622411+00:00",
+      "verification": "dated_reference_rate_not_retail_quote",
+      "sources": [
+        {
+          "id": "35ad3425-0959-496a-a828-7e971759eb75",
+          "title": "NBP reference rate",
+          "url": "https://api.nbp.pl/api/exchangerates/rates/a/EUR/?format=json"
+        }
+      ]
+    },
+    {
+      "request_id": "search-without-key",
+      "status": "failed",
+      "detail": "Add a Brave Search API key in Tools settings. No search was sent.",
+      "data": {},
+      "observed_at": "2026-10-22T07:40:34.622584+00:00",
+      "verification": "not_completed",
+      "sources": []
+    }
+  ],
+  "brave_authenticated": false
+}

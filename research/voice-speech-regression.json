@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-20",
+  "microphone_used": false,
+  "selected_voice": {
+    "name": "Ava (Premium)",
+    "rate": 1,
+    "quality": "premium",
+    "speaking": false,
+    "language": "en-US",
+    "id": "com.apple.voice.premium.en-US.Ava",
+    "start_latency_ms": null
+  },
+  "last_start_latency_ms": 73.7769603729248,
+  "checks": [
+    "natural completion releases suppression",
+    "replacement ignores old cancellation",
+    "explicit stop releases suppression",
+    "speech events preserve RPC routing and report start/stop"
+  ],
+  "note": "Audible TTS lifecycle integration; human output quality is not assessed."
+}

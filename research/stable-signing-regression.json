@@ -1,0 +1,15 @@
+{
+  "date": "2026-10-21",
+  "identity": "3BD20D10636D3E328557D8061A8E22152E12E732",
+  "changed_binary_hashes": [
+    "0edda9c4f9491f20d2fb16499b9e8d53a9171f9c",
+    "5eeebd8143527fc86073eed957e902fc332752fa"
+  ],
+  "designated_requirement": "identifier \"com.yiome.local-assistant.signing-probe\" and certificate root = H\"3bd20d10636d3e328557d8061a8e22152e12e732\"",
+  "checks": [
+    "different code hashes",
+    "identical certificate-bound requirement",
+    "both revisions satisfy original requirement"
+  ],
+  "note": "No TCC database modification. Real permission retention needs a granted app upgrade trial."
+}

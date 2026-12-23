@@ -1,0 +1,1 @@
+{"speech_wake_lifecycle":"passed","word_boundary_cases":13,"streaming_handoff":"one recognizer; early partial cue; final-only dispatch","microphone_used":false,"recognizer":"injected callbacks; Apple accuracy not measured"}

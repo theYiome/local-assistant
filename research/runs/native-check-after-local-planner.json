@@ -1,0 +1,72 @@
+{
+  "apps": 91,
+  "capabilities": [
+    {
+      "id": "app.open",
+      "availability": "available",
+      "reason": ""
+    },
+    {
+      "availability": "available",
+      "reason": "",
+      "id": "app.quit"
+    },
+    {
+      "reason": "",
+      "availability": "available",
+      "id": "audio.volume.set"
+    },
+    {
+      "availability": "available",
+      "reason": "Built-in display; undocumented DisplayServices adapter.",
+      "id": "display.brightness.set"
+    },
+    {
+      "id": "desktop.reveal",
+      "reason": "Configure a Show Desktop keyboard shortcut in macOS first.",
+      "availability": "unsupported"
+    },
+    {
+      "id": "window.close",
+      "reason": "Uses the last external application's focused window.",
+      "availability": "available"
+    },
+    {
+      "availability": "available",
+      "reason": "Uses the last external application's focused window.",
+      "id": "window.minimize"
+    },
+    {
+      "id": "system.info",
+      "availability": "available",
+      "reason": ""
+    },
+    {
+      "id": "voice.push_to_talk",
+      "availability": "permission_required",
+      "reason": "English, on-device. Requires Microphone and Speech Recognition."
+    },
+    {
+      "reason": "Wake-word listening is a later milestone.",
+      "id": "voice.wake_word",
+      "availability": "unsupported"
+    },
+    {
+      "availability": "unsupported",
+      "reason": "App Intents packaging is not included in this first prototype.",
+      "id": "siri.app_intents"
+    }
+  ],
+  "permissions": {
+    "speech": "not_determined",
+    "microphone": "denied",
+    "accessibility": "authorized"
+  },
+  "system_info": "Version 27.2 (Build 26B118). 10 CPU cores, 16 GB memory. 91 applications discovered.",
+  "latency_ms": {
+    "cold_catalog": 334.39,
+    "cached_catalog": 35.91,
+    "system_info": 1.7
+  },
+  "checks": "catalog paths and IDs, persistent RPC, system information, permission states, invalid tool/percentage/app/method/privacy target rejection"
+}

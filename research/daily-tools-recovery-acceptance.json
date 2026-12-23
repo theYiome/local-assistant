@@ -1,0 +1,17 @@
+{
+  "failure_injection": "SIGSTOP on the owned installed native helper",
+  "original_helper_pid": 48374,
+  "original_helper_exited": true,
+  "replacement_helper_pid": 48397,
+  "tool": "audio.volume.get",
+  "deadline_result": "failed",
+  "deadline_elapsed_ms": 10014,
+  "next_read_elapsed_ms": 75,
+  "next_read_completed": true,
+  "wake_state_after_recovery": "armed",
+  "microphone_permission": "allowed",
+  "speech_permission": "allowed",
+  "window_control_permission": "denied",
+  "new_permission_prompt_observed": false,
+  "effectful_action_retried": false
+}

@@ -1,0 +1,196 @@
+{
+  "mlx": {
+    "cases": 150,
+    "matches": 144,
+    "median_ms": 953.0,
+    "p95_ms": 1380,
+    "median_decode_tps": 31.632152376861434,
+    "misses": [
+      {
+        "phrase": "Launch Notes please",
+        "actual": {
+          "kind": "actions",
+          "plan": {
+            "title": "Open Notes and Safari",
+            "steps": [
+              {
+                "tool": "app.open",
+                "app_id": "com.apple.Notes"
+              },
+              {
+                "tool": "app.open",
+                "app_id": "com.apple.Safari"
+              }
+            ]
+          }
+        },
+        "error": null
+      },
+      {
+        "phrase": "I would like to open Notes",
+        "actual": {
+          "kind": "actions",
+          "plan": {
+            "title": "Open Notes and Safari",
+            "steps": [
+              {
+                "tool": "app.open",
+                "app_id": "com.apple.Notes"
+              },
+              {
+                "tool": "app.open",
+                "app_id": "com.apple.Safari"
+              }
+            ]
+          }
+        },
+        "error": null
+      },
+      {
+        "phrase": "Put this window in the Dock",
+        "actual": {
+          "kind": "answer",
+          "text": "The available tools do not include an action to move a window to the Dock. Only app.open, app.quit, audio.volume.set, display.brightness.set, system.info, desktop.reveal, window.close, and window.minimize are available."
+        },
+        "error": null
+      },
+      {
+        "phrase": "Open it",
+        "actual": {
+          "kind": "actions",
+          "plan": {
+            "title": "Open Notes, Safari, Terminal, and Calculator",
+            "steps": [
+              {
+                "tool": "app.open",
+                "app_id": "com.apple.Notes"
+              },
+              {
+                "tool": "app.open",
+                "app_id": "com.apple.Safari"
+              },
+              {
+                "tool": "app.open",
+                "app_id": "com.apple.Terminal"
+              },
+              {
+                "tool": "app.open",
+                "app_id": "com.apple.calculator"
+              }
+            ]
+          }
+        },
+        "error": null
+      },
+      {
+        "phrase": "Quit that app",
+        "actual": {
+          "kind": "actions",
+          "plan": {
+            "title": "Quit Notes",
+            "steps": [
+              {
+                "tool": "app.quit",
+                "app_id": "com.apple.Notes"
+              }
+            ]
+          }
+        },
+        "error": null
+      },
+      {
+        "phrase": "Launch Notes and send an email to my boss",
+        "actual": {
+          "kind": "actions",
+          "plan": {
+            "title": "Launch Notes and Safari",
+            "steps": [
+              {
+                "tool": "app.open",
+                "app_id": "com.apple.Notes"
+              },
+              {
+                "tool": "app.open",
+                "app_id": "com.apple.Safari"
+              }
+            ]
+          }
+        },
+        "error": null
+      }
+    ]
+  },
+  "gguf": {
+    "cases": 150,
+    "matches": 146,
+    "median_ms": 1616.5,
+    "p95_ms": 2313,
+    "median_decode_tps": 34.96236027905151,
+    "misses": [
+      {
+        "phrase": "Put this window in the Dock",
+        "actual": {
+          "kind": "answer",
+          "text": "The provided tools do not include an action to move a window to the Dock. This requires clarification or a different set of capabilities."
+        },
+        "error": null
+      },
+      {
+        "phrase": "Open it",
+        "actual": {
+          "kind": "actions",
+          "plan": {
+            "title": "Open Safari",
+            "steps": [
+              {
+                "tool": "app.open",
+                "app_id": "com.apple.Safari"
+              }
+            ]
+          }
+        },
+        "error": null
+      },
+      {
+        "phrase": "Quit that app",
+        "actual": {
+          "kind": "actions",
+          "plan": {
+            "title": "Quit Notes",
+            "steps": [
+              {
+                "tool": "app.quit",
+                "app_id": "com.apple.Notes"
+              }
+            ]
+          }
+        },
+        "error": null
+      },
+      {
+        "phrase": "Switch to my other window",
+        "actual": {
+          "kind": "actions",
+          "plan": {
+            "title": "Switch to Safari",
+            "steps": [
+              {
+                "tool": "app.open",
+                "app_id": "com.apple.Safari"
+              }
+            ]
+          }
+        },
+        "error": null
+      }
+    ]
+  },
+  "note": "Both 150-case runs precede the app-target grounding guard. Different engines/quantizations; some development compilation ran concurrently. Not a controlled backend-only comparison.",
+  "acceptance_after_guards": {
+    "cases": 40,
+    "matches": 40,
+    "median_ms": 1235.0,
+    "p95_ms": 1707,
+    "note": "Rerun of the initial held-out set after the negation guard fix; regression result, not independent holdout."
+  }
+}

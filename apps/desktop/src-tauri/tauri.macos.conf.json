@@ -1,0 +1,10 @@
+{
+  "bundle": {
+    "targets": [
+      "app"
+    ],
+    "resources": {
+      "../../../native/macos/bin/": "native/"
+    }
+  }
+}

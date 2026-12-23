@@ -1,0 +1,133 @@
+{
+  "checks": [
+    {
+      "tool": "app.running.list",
+      "status": "completed",
+      "latency_ms": 3.39,
+      "verification": "native_observation"
+    },
+    {
+      "tool": "audio.devices.list",
+      "status": "completed",
+      "latency_ms": 23.19,
+      "verification": "native_observation"
+    },
+    {
+      "tool": "media.players.list",
+      "status": "completed",
+      "latency_ms": 0.25,
+      "verification": "native_observation"
+    },
+    {
+      "tool": "display.list",
+      "status": "completed",
+      "latency_ms": 0.18,
+      "verification": "native_observation"
+    },
+    {
+      "tool": "system.health.get",
+      "status": "completed",
+      "latency_ms": 0.2,
+      "verification": "native_observation"
+    },
+    {
+      "tool": "network.status.get",
+      "status": "completed",
+      "latency_ms": 0.33,
+      "verification": "native_observation"
+    },
+    {
+      "tool": "system.keep_awake.set",
+      "status": "completed",
+      "latency_ms": 0.43,
+      "verification": "os_power_assertion"
+    },
+    {
+      "tool": "system.keep_awake.set",
+      "status": "completed",
+      "latency_ms": 0.06,
+      "verification": "os_power_assertion"
+    },
+    {
+      "tool": "system.keep_awake.set",
+      "status": "completed",
+      "latency_ms": 0.17,
+      "verification": "os_power_assertion"
+    },
+    {
+      "tool": "audio.volume.get",
+      "status": "completed",
+      "latency_ms": 72.9,
+      "verification": "native_observation"
+    },
+    {
+      "tool": "audio.volume.adjust",
+      "status": "completed",
+      "latency_ms": 10.86,
+      "verification": "read_write_read"
+    },
+    {
+      "tool": "audio.volume.get",
+      "status": "completed",
+      "latency_ms": 0.89,
+      "verification": "native_observation"
+    },
+    {
+      "tool": "audio.mute.set",
+      "status": "completed",
+      "latency_ms": 1.51,
+      "verification": "read_write_read"
+    },
+    {
+      "tool": "audio.volume.get",
+      "status": "completed",
+      "latency_ms": 0.71,
+      "verification": "native_observation"
+    },
+    {
+      "tool": "media.state.get",
+      "status": "failed",
+      "latency_ms": 16.94,
+      "verification": "not_completed"
+    },
+    {
+      "tool": "calendar.list",
+      "status": "failed",
+      "latency_ms": 0.08,
+      "verification": "permission_denied"
+    },
+    {
+      "tool": "media.pause",
+      "status": "failed",
+      "latency_ms": 0.18,
+      "verification": "not_completed"
+    },
+    {
+      "tool": "audio.volume.adjust",
+      "status": "failed",
+      "latency_ms": 0.05,
+      "verification": "not_completed"
+    },
+    {
+      "tool": "shell.run",
+      "status": "failed",
+      "latency_ms": 0.04,
+      "verification": "not_completed"
+    },
+    {
+      "tool": "audio.mute.set",
+      "status": "completed",
+      "latency_ms": 2.21,
+      "verification": "read_write_read"
+    },
+    {
+      "tool": "audio.volume.get",
+      "status": "completed",
+      "latency_ms": 0.79,
+      "verification": "native_observation"
+    }
+  ],
+  "volume_and_mute_restored": true,
+  "media_playback_tested": false,
+  "note": "No playback command was sent to a real player; no Automation grant was requested."
+}

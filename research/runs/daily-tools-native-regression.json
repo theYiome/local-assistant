@@ -1,0 +1,217 @@
+{
+  "apps": 91,
+  "capabilities": [
+    {
+      "id": "app.open",
+      "reason": "",
+      "availability": "available"
+    },
+    {
+      "reason": "",
+      "id": "app.quit",
+      "availability": "available"
+    },
+    {
+      "id": "audio.volume.set",
+      "reason": "",
+      "availability": "available"
+    },
+    {
+      "availability": "available",
+      "reason": "Built-in display; undocumented DisplayServices adapter.",
+      "id": "display.brightness.set"
+    },
+    {
+      "availability": "unsupported",
+      "reason": "Configure a Show Desktop keyboard shortcut in macOS first.",
+      "id": "desktop.reveal"
+    },
+    {
+      "id": "window.close",
+      "availability": "available",
+      "reason": "Uses the last external application's focused window."
+    },
+    {
+      "id": "window.minimize",
+      "reason": "Uses the last external application's focused window.",
+      "availability": "available"
+    },
+    {
+      "id": "system.info",
+      "availability": "available",
+      "reason": ""
+    },
+    {
+      "id": "voice.push_to_talk",
+      "reason": "English, on-device. Requires Microphone and Speech Recognition.",
+      "availability": "permission_required"
+    },
+    {
+      "id": "voice.wake_word",
+      "reason": "Local speech-gated Apple recognition for Mimi; Sherpa-ONNX for Lulu. Enable in Voice settings.",
+      "availability": "available"
+    },
+    {
+      "id": "siri.app_intents",
+      "availability": "unsupported",
+      "reason": "App Intents packaging is not included in this first prototype."
+    },
+    {
+      "id": "app.running.list",
+      "reason": "macOS adapter",
+      "availability": "available"
+    },
+    {
+      "id": "app.active.get",
+      "availability": "available",
+      "reason": "macOS adapter"
+    },
+    {
+      "availability": "available",
+      "reason": "macOS adapter",
+      "id": "app.focus"
+    },
+    {
+      "id": "audio.volume.get",
+      "availability": "available",
+      "reason": "macOS adapter"
+    },
+    {
+      "reason": "macOS adapter",
+      "id": "audio.volume.adjust",
+      "availability": "available"
+    },
+    {
+      "reason": "macOS adapter",
+      "availability": "available",
+      "id": "audio.mute.set"
+    },
+    {
+      "id": "audio.devices.list",
+      "availability": "available",
+      "reason": "macOS adapter"
+    },
+    {
+      "reason": "macOS adapter",
+      "availability": "available",
+      "id": "audio.output.select"
+    },
+    {
+      "reason": "Running Music/Spotify only; per-app Automation consent may be needed. Operations are probed at execution.",
+      "id": "media.players.list",
+      "availability": "available"
+    },
+    {
+      "id": "media.state.get",
+      "reason": "Running Music/Spotify only; per-app Automation consent may be needed. Operations are probed at execution.",
+      "availability": "available"
+    },
+    {
+      "id": "media.play",
+      "availability": "available",
+      "reason": "Running Music/Spotify only; per-app Automation consent may be needed. Operations are probed at execution."
+    },
+    {
+      "id": "media.pause",
+      "availability": "available",
+      "reason": "Running Music/Spotify only; per-app Automation consent may be needed. Operations are probed at execution."
+    },
+    {
+      "reason": "Running Music/Spotify only; per-app Automation consent may be needed. Operations are probed at execution.",
+      "availability": "available",
+      "id": "media.next"
+    },
+    {
+      "reason": "Running Music/Spotify only; per-app Automation consent may be needed. Operations are probed at execution.",
+      "availability": "available",
+      "id": "media.previous"
+    },
+    {
+      "availability": "available",
+      "reason": "Running Music/Spotify only; per-app Automation consent may be needed. Operations are probed at execution.",
+      "id": "media.stop"
+    },
+    {
+      "reason": "Running Music/Spotify only; per-app Automation consent may be needed. Operations are probed at execution.",
+      "id": "media.seek",
+      "availability": "available"
+    },
+    {
+      "availability": "available",
+      "reason": "macOS adapter",
+      "id": "display.list"
+    },
+    {
+      "availability": "available",
+      "reason": "macOS adapter",
+      "id": "system.health.get"
+    },
+    {
+      "reason": "macOS adapter",
+      "id": "clipboard.read",
+      "availability": "available"
+    },
+    {
+      "id": "clipboard.write",
+      "availability": "available",
+      "reason": "macOS adapter"
+    },
+    {
+      "reason": "macOS adapter",
+      "id": "shortcut.list",
+      "availability": "available"
+    },
+    {
+      "reason": "Selected text from an accessible captured app; requires Accessibility.",
+      "id": "selection.get",
+      "availability": "available"
+    },
+    {
+      "id": "display.brightness.get",
+      "availability": "available",
+      "reason": "Built-in display; DisplayServices adapter."
+    },
+    {
+      "availability": "available",
+      "id": "display.brightness.adjust",
+      "reason": "Built-in display; DisplayServices adapter."
+    },
+    {
+      "id": "calendar.list",
+      "availability": "permission_required",
+      "reason": "Connect Calendar in Tools. Reading requires macOS full calendar access; commits require review."
+    },
+    {
+      "reason": "Connect Calendar in Tools. Reading requires macOS full calendar access; commits require review.",
+      "availability": "permission_required",
+      "id": "calendar.agenda"
+    },
+    {
+      "availability": "permission_required",
+      "id": "calendar.freebusy",
+      "reason": "Connect Calendar in Tools. Reading requires macOS full calendar access; commits require review."
+    },
+    {
+      "reason": "Connect Calendar in Tools. Reading requires macOS full calendar access; commits require review.",
+      "availability": "permission_required",
+      "id": "calendar.event.prepare"
+    },
+    {
+      "id": "calendar.event.commit",
+      "availability": "permission_required",
+      "reason": "Connect Calendar in Tools. Reading requires macOS full calendar access; commits require review."
+    }
+  ],
+  "permissions": {
+    "accessibility": "authorized",
+    "microphone": "authorized",
+    "speech": "not_determined"
+  },
+  "system_info": "Version 27.2 (Build 26B118). 10 CPU cores, 16 GB memory. 91 applications discovered.",
+  "latency_ms": {
+    "cold_catalog": 97.47,
+    "cached_catalog": 10.63,
+    "system_info": 0.36
+  },
+  "checks": "catalog paths and IDs, persistent RPC, system information, permission states, invalid tool/percentage/app/method/privacy target rejection; voice off/mute, devices, invalid wake/cue rejection and stale-result isolation"
+}

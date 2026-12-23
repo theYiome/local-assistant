@@ -1,0 +1,1880 @@
+[
+  {
+    "id": "capabilities.list",
+    "description": "List live tool availability",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "runtime",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "tool.find",
+    "description": "Find relevant supported tools",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "runtime",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "tool.describe",
+    "description": "Read the exact contract for a named tool",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "tool_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "tool_id"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "runtime",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "connections.status",
+    "description": "Read browser, media, calendar and search connection state without requesting permissions",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "runtime",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "discovery.refresh",
+    "description": "Rescan installed applications and tool availability",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "runtime",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "system.keep_awake.set",
+    "description": "Prevent idle system sleep while the assistant runs; display sleep is allowed; does not override lid closure",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "enabled"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": true,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "network.status.get",
+    "description": "Read active network interfaces and addresses; does not prove Internet connectivity",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "permissions.status",
+    "description": "Read existing OS permissions",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "app.running.list",
+    "description": "List running apps, never installed apps",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "app.active.get",
+    "description": "Read captured foreground app",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "app.focus",
+    "description": "Focus a running app by discovered ID",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "app_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "app_id"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": true,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "audio.volume.get",
+    "description": "Read output volume and mute",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "audio.volume.adjust",
+    "description": "Read/clamp/change output volume by percentage points",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "delta_points": {
+          "type": "integer",
+          "minimum": -100,
+          "maximum": 100
+        }
+      },
+      "required": [
+        "delta_points"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "native",
+    "retry_safe": false,
+    "learnable": true,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "audio.mute.set",
+    "description": "Set explicit system mute",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "muted": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "muted"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": true,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "audio.devices.list",
+    "description": "List available audio outputs",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "audio.output.select",
+    "description": "Select a discovered output device",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "device_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "device_id"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": true,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "media.players.list",
+    "description": "List running supported players",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "media.state.get",
+    "description": "Read track and state from a running player",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "player_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "media.play",
+    "description": "Resume a running player; does not launch apps",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "player_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": true,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "media.pause",
+    "description": "Pause a running player",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "player_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": true,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "media.next",
+    "description": "Advance exactly once; no automatic retries",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "player_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "native",
+    "retry_safe": false,
+    "learnable": true,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "media.previous",
+    "description": "Previous track or beginning depending on player",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "player_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "native",
+    "retry_safe": false,
+    "learnable": true,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "media.stop",
+    "description": "Stop a supported player",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "player_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": true,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "media.seek",
+    "description": "Seek to an absolute position in seconds",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "player_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "position": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 86400
+        }
+      },
+      "required": [
+        "position"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": true,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "display.list",
+    "description": "List connected displays",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "display.brightness.get",
+    "description": "Read built-in display brightness",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "display.brightness.adjust",
+    "description": "Adjust built-in brightness by points",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "delta_points": {
+          "type": "integer",
+          "minimum": -100,
+          "maximum": 100
+        }
+      },
+      "required": [
+        "delta_points"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "native",
+    "retry_safe": false,
+    "learnable": true,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "system.health.get",
+    "description": "Read memory, uptime and home-volume storage",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "clipboard.read",
+    "description": "Read clipboard only on request",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "clipboard.write",
+    "description": "Write requested plain text to clipboard",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "selection.get",
+    "description": "Read selected text from captured accessible app",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "shortcut.list",
+    "description": "List installed macOS Shortcuts without running",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "assistant.stop",
+    "description": "Stop speech and cancel active tool work",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "runtime",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "assistant.status.get",
+    "description": "Read assistant state",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "runtime",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "assistant.listening.set",
+    "description": "Enable or mute wake listening",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "enabled"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "runtime",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "file.roots.list",
+    "description": "List folders explicitly granted by the user",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "files",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "file.search",
+    "description": "Search filenames only within granted folders",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "root_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "files",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "file.metadata",
+    "description": "Read metadata from a non-expired file handle",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "file_handle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "file_handle"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "files",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "file.read",
+    "description": "Read bounded UTF-8 text with line anchors",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "file_handle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "start_line": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 604800
+        }
+      },
+      "required": [
+        "file_handle"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "files",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "file.create",
+    "description": "Create a new text file without overwrite in a granted folder",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "root_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        }
+      },
+      "required": [
+        "root_id",
+        "name",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "files",
+    "retry_safe": false,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "folder.create",
+    "description": "Create a new folder without overwrite",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "root_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "root_id",
+        "name"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "files",
+    "retry_safe": false,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "file.open",
+    "description": "Open a resolved file using its default app",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "file_handle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "file_handle"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "files",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "file.reveal",
+    "description": "Reveal a resolved file in Finder",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "file_handle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "file_handle"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "files",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "browser.tabs.list",
+    "description": "List tabs from the explicitly connected browser",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "browser",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "browser.tab.current",
+    "description": "Read current tab metadata",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "browser",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "browser.page.read",
+    "description": "Read selected/visible page text from an authorized tab",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "tab_handle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "query": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "browser",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "browser.page.find",
+    "description": "Find passages in an authorized page",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "tab_handle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "query": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        }
+      },
+      "required": [
+        "tab_handle",
+        "query"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "browser",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "browser.tab.open",
+    "description": "Open a user-requested HTTP(S) URL",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        }
+      },
+      "required": [
+        "url"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "browser",
+    "retry_safe": false,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "browser.tab.focus",
+    "description": "Focus a tab whose URL still matches its handle",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "tab_handle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "tab_handle"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "browser",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "browser.tab.close",
+    "description": "Close exactly the resolved tab",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "tab_handle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "tab_handle"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "browser",
+    "retry_safe": false,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "browser.media.control",
+    "description": "Play/pause a single media element on an authorized page",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "tab_handle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "operation": {
+          "type": "string",
+          "enum": [
+            "play",
+            "pause"
+          ]
+        }
+      },
+      "required": [
+        "tab_handle",
+        "operation"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "system_write",
+    "adapter": "browser",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "time.get",
+    "description": "Read date and time in an IANA timezone",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "timezone": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "local",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "calculate",
+    "description": "Evaluate bounded arithmetic; no code or shell",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "expression": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        }
+      },
+      "required": [
+        "expression"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "local",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "units.convert",
+    "description": "Convert common compatible units",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "number",
+          "minimum": -1000000000000.0,
+          "maximum": 1000000000000.0
+        },
+        "from_unit": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "to_unit": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "value",
+        "from_unit",
+        "to_unit"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "local",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "timer.create",
+    "description": "Create a durable countdown; alerts on resume if asleep",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "seconds": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 604800
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "seconds"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "local",
+    "retry_safe": false,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "timer.list",
+    "description": "List countdowns and remaining time",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "local",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "timer.control",
+    "description": "Pause/resume/cancel a timer; omit ID only when unambiguous",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "timer_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "operation": {
+          "type": "string",
+          "enum": [
+            "pause",
+            "resume",
+            "cancel"
+          ]
+        }
+      },
+      "required": [
+        "operation"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "local",
+    "retry_safe": false,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "alarm.schedule",
+    "description": "Schedule one alarm with explicit RFC3339 time",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "when": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "when"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "local",
+    "retry_safe": false,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "alarm.cancel",
+    "description": "Cancel a resolved alarm",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "alarm_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "alarm_id"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "local",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "reminder.create",
+    "description": "Save an app-owned reminder; optional RFC3339 due time",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "due": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "local",
+    "retry_safe": false,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "reminder.list",
+    "description": "List incomplete reminders",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "local",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "reminder.complete",
+    "description": "Complete a reminder by ID",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "reminder_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "reminder_id"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "local",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "note.create",
+    "description": "Save a local note",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "local",
+    "retry_safe": false,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "note.search",
+    "description": "Find notes using local full-text retrieval",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "local",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "note.read",
+    "description": "Read a bounded saved note",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "note_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "note_id"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "local",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "note.append",
+    "description": "Append with revision conflict protection",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "note_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 604800
+        }
+      },
+      "required": [
+        "note_id",
+        "text",
+        "revision"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "local",
+    "retry_safe": false,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "task.add",
+    "description": "Add an app-owned task or shopping item",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "list": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "local",
+    "retry_safe": false,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "task.list",
+    "description": "Read unfinished tasks",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "list": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "local",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "task.complete",
+    "description": "Complete a task by ID",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "task_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "task_id"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "local",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "memory.remember",
+    "description": "Save an explicitly requested fact/preference",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "local",
+    "retry_safe": false,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "memory.search",
+    "description": "Retrieve relevant user-saved facts",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "local",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "memory.forget",
+    "description": "Delete a saved fact by ID",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "memory_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "memory_id"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "local",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "history.inspect",
+    "description": "Inspect recent tool outcomes without arguments/secrets",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "local",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "web.research",
+    "description": "Retrieve compact current evidence with source IDs; no private context",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "question": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "depth": {
+          "type": "string",
+          "enum": [
+            "quick",
+            "research"
+          ]
+        },
+        "language": {
+          "type": "string",
+          "enum": [
+            "en",
+            "pl"
+          ]
+        },
+        "freshness": {
+          "type": "string",
+          "enum": [
+            "any",
+            "day",
+            "week",
+            "month",
+            "year"
+          ]
+        }
+      },
+      "required": [
+        "question"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "web",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 25000
+  },
+  {
+    "id": "web.source.read",
+    "description": "Read relevant passages from a previously returned public source",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "query": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        }
+      },
+      "required": [
+        "source_id"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "web",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 25000
+  },
+  {
+    "id": "weather.forecast",
+    "description": "Read weather for a named city",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "place": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        }
+      },
+      "required": [
+        "place"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "web",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 25000
+  },
+  {
+    "id": "currency.reference",
+    "description": "Read NBP reference exchange rate against PLN",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "currency": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "currency"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "web",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 25000
+  },
+  {
+    "id": "calendar.list",
+    "description": "List calendars after an explicit Calendar connection",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "calendar.agenda",
+    "description": "Read a bounded agenda with explicit RFC3339 start/end",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "start": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "end": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "calendar_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "start",
+        "end"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "calendar.freebusy",
+    "description": "Read busy intervals without event titles",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "start": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "end": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "calendar_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "start",
+        "end"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "read",
+    "adapter": "native",
+    "retry_safe": true,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "calendar.event.prepare",
+    "description": "Prepare a personal event draft without saving it",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "start": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "end": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "calendar_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "title",
+        "start",
+        "end",
+        "calendar_id"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "local_write",
+    "adapter": "native",
+    "retry_safe": false,
+    "learnable": false,
+    "timeout_ms": 10000
+  },
+  {
+    "id": "calendar.event.commit",
+    "description": "Save the exact reviewed draft once; no invitations",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "draft_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "draft_id"
+      ],
+      "additionalProperties": false
+    },
+    "effect": "external_write",
+    "adapter": "native",
+    "retry_safe": false,
+    "learnable": false,
+    "timeout_ms": 10000
+  }
+]

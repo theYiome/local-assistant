@@ -1,0 +1,7 @@
+{
+  "native_messaging_framing": true,
+  "isolated_database": true,
+  "request_response_roundtrip": true,
+  "expired_and_cancelled_jobs_not_dispatched": true,
+  "real_browser_permissions_tested": false
+}

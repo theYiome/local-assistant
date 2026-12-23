@@ -1,0 +1,33 @@
+# Priority review and finish — 22 October 2026
+
+Scope: finish the execution, responsiveness and correctness gaps that affect everyday use of the existing prototype. This review does not expand the 152-item roadmap into a completion claim.
+
+## Findings resolved
+
+| Finding | Change | Evidence |
+| --- | --- | --- |
+| Synchronous file I/O could exceed an async timeout while holding the host's tool store | File calls and folder-grant mutations now run in a short-lived mode of the signed host executable, before Tauri/UI initialization. The host kills the worker on timeout/cancellation and keeps its own SQLite mutex free. Mutations keep durable reservations in the host. | Worker protocol grant/search/read/create/revoke/refused-native tests; process timeout kills the child; installed UI search 8 ms. |
+| Stop during startup could be forgotten when planning captured its cancellation generation later | Capture the generation before discovery/model startup and recheck before dispatch. Preserve unknown outcomes for dispatched mutations. Cancelled UI results no longer offer “Connect planner.” | Installed cold-start Stop returned Cancelled and no later proposal/answer; interruption/reaping tests. |
+| A dropped native RPC future could leave the helper blocked after the tool deadline | A native-tool deadline now reaps the helper and reconfigures saved listening only with existing authorized microphone/speech grants. No command is retried and no permission is requested automatically. | Owned-child timeout/interrupt tests; [installed failure injection](daily-tools-recovery-acceptance.json): deadline 10,014 ms, old helper exited, Mimi rearmed, next read 75 ms. |
+| The model could borrow an example's weather city | Missing-location questions ask for city/country. Weather proposals must ground the place in the current request. | Unit/transport regression; actual “what's the weather” asks the location. |
+| The model could omit an unsupported messaging clause and propose only opening Calculator | Capability-aware messaging preflight returns an explanation without proposing a partial operation. | No-network transport test and 40-case legacy corpus. This is a targeted guard, not a proof of arbitrary-language completeness. |
+| Simple network/math questions could receive invented state or bypass the calculator | Narrow complete expressions and live network queries use typed deterministic observation tools, with negation/compound exclusions. | Routing tests and proposal corpus; real adapters separately checked. |
+| Timed reminder wording could save an unscheduled item; planner lacked current time | Two relative-reminder grammars create real due timestamps. Other temporal wording delegates to planning. The model receives current UTC/local time and offset. Clock/alarm displays default to system-local time, and unscheduled reminders explicitly say they have no alert time. | Relative-time/case/bounds tests; installed two-second reminder actually alerted and was marked complete. |
+| Tool readiness was misleading | Tools shows actual connection/key state, refreshes it after changes, marks missing browser/search/file connections unavailable, and does not describe an empty API-key field as already saved. | Installed Tools page showed Music connected and the actual missing integrations. |
+| Windows dependency and packaging were accidentally Mac/Unix-specific | Shared tools dependency moved to general dependencies; Mac resources/bundle target moved into the Mac platform config; default build command no longer forces an app bundle; browser host honors OS data paths. | Three launcher/config checks and Mac packaging. Windows/Linux device builds remain unaccepted. |
+| Expired cache/jobs and result payloads accumulated indefinitely | Hourly bounded maintenance removes expired evidence/old browser jobs/old delivered timers, and drops journal output bodies after 30 days. Fingerprints/status remain so cleanup cannot re-enable an old mutation ID. | Retention/idempotency test, including old completed IDs, conflicting arguments and active timers. |
+
+Platform configuration follows the [Tauri platform-specific configuration mechanism](https://v2.tauri.app/reference/config/). File-worker results and cancellation tests do not establish that an operating system can undo a filesystem write already dispatched; uncertain effects remain unknown and are never blindly retried.
+
+## Acceptance
+
+- 59 Rust tests and three Node launcher/config checks passed.
+- TypeScript, Vite, strict Clippy, Swift compilation, signed Mac packaging and deep bundle verification passed.
+- Command/routing regressions: 8/8 daily-tool cases, 4/4 follow-up cases, 40/40 legacy cases. Deterministic rules and guards are included; these are not 52 independent model-accuracy trials.
+- Real app: cold cancellation, weather clarification, actual sourced weather, native Music observation/pause while already stopped, native audio changes with restoration, keep-awake enable/release, connection readiness, scoped file access and scheduled reminder alert/cleanup.
+- Final failure injection deliberately suspended the owned native helper. The read-only request failed at its deadline, the old process was reaped, a new helper armed Mimi with retained grants, and a subsequent read passed. No failed action was retried.
+- [File worker protocol](daily-tools-file-worker-acceptance.json), [installed UI](daily-tools-ui-acceptance.json), [native acceptance](daily-tools-native-acceptance.json), [installed build identity](daily-tools-final-build.json).
+
+The historical 69-second first file search remains recorded. Its underlying cause was not established; the file isolation/deadline change prevents that class of request from blocking the host's store/async thread, and the reviewed UI search took 8 ms. This is not a general filesystem performance or 24-hour reliability benchmark.
+
+Window Control is now Allowed after replacing an obsolete hash-bound grant with the current certificate requirement. The grant survives relaunch; installed Calculator minimize and close-request actions were accepted. Show Desktop still requires a configured macOS shortcut. See [window acceptance](daily-tools-window-acceptance.json) for timings and verification limits. Brave lacks a configured key, Calendar/Spotify are not authorized, and no browser extension is connected. Those providers cannot be declared live-accepted. Windows/Linux native adapters, account integrations, broader media support, general UI automation, Home Assistant and the remaining 63 catalogue IDs remain backlog. The installed Mac prototype is locally signed, not notarized for distribution.

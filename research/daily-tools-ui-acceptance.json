@@ -1,0 +1,125 @@
+{
+  "release_path": "~/Applications/Local Assistant.app",
+  "checks": [
+    {
+      "request": "what apps are running",
+      "outcome": "completed",
+      "observed_latency_ms": 6,
+      "detail": "Listed live applications, not installed catalogue."
+    },
+    {
+      "request": "calculate (12+3)*4",
+      "outcome": "completed",
+      "answer": "60"
+    },
+    {
+      "request": "set a timer for 2 seconds",
+      "outcome": "created_and_alerted",
+      "detail": "Timer result and subsequent alert appeared in the real UI."
+    },
+    {
+      "request": "Tell me which applications I currently have open",
+      "outcome": "answer_with_observation",
+      "observed_latency_ms": 2984,
+      "detail": "Observed app list returned to local model; it named the observed four apps."
+    },
+    {
+      "request": "what is playing",
+      "outcome": "permission_gated",
+      "detail": "No Music grant; this led to explicit connection UI, Apple Events entitlement and nonprompting preflight."
+    },
+    {
+      "request": "what is playing",
+      "outcome": "completed",
+      "observed_latency_ms": 163,
+      "detail": "Installed app observed Music stopped; real Automation access worked."
+    },
+    {
+      "request": "pause music",
+      "outcome": "completed",
+      "observed_latency_ms": 244,
+      "detail": "Verified player remained stopped; does not establish audible playback/seek/skip."
+    },
+    {
+      "request": "is it raining in [city], Poland",
+      "outcome": "completed",
+      "observed_latency_ms": 271,
+      "detail": "Structured live weather with temperature, precipitation, tomorrow forecast and source link; returned to armed after speech."
+    },
+    {
+      "request": "keep awake / allow idle sleep",
+      "outcome": "completed_and_restored",
+      "observed_latency_ms": 1,
+      "detail": "Installed helper held Local Assistant host power assertion observed through pmset, then released it."
+    },
+    {
+      "request": "connections.status from Tools",
+      "outcome": "completed",
+      "observed_latency_ms": 28,
+      "detail": "Real consent/connection state read without prompting."
+    },
+    {
+      "request": "Stop during model request",
+      "outcome": "cancelled",
+      "detail": "Real UI reported Planning cancelled; no proposal was executed. Mimi returned to armed. Cancelled-result UI labeling was subsequently corrected."
+    },
+    {
+      "request": "Grant fixture folder, file.search, file.read, revoke, file.read",
+      "outcome": "completed_with_latency_issue",
+      "first_search_latency_ms": 69353,
+      "repeat_search_latency_ms": 0,
+      "read_latency_ms": 1,
+      "detail": "Located assistant-test.txt, read exact fixture text, revoked the only grant, then refused the old handle as outside granted folders. First search stalled; root cause unproven. Synchronous filesystem calls do not have a hard interruptible deadline.",
+      "followup": "Superseded by isolated signed worker execution; final installed UI search 8 ms. Historical stall cause remains unproven."
+    },
+    {
+      "request": "Stop during cold planner startup",
+      "outcome": "cancelled",
+      "detail": "Final UI showed TOOLS cancelled / Cancelled, no Connect planner action, and no late model answer/proposal."
+    },
+    {
+      "request": "what's the weather",
+      "outcome": "clarification",
+      "detail": "Asked Which city and country should I check? No guessed example city."
+    },
+    {
+      "request": "file.search after isolated-worker review",
+      "outcome": "completed",
+      "observed_latency_ms": 8,
+      "detail": "Actual installed UI found example.txt in explicitly granted /tmp fixture; grant revoked and fixture removed afterward."
+    },
+    {
+      "request": "remind me in 2 seconds to finish the assistant review test",
+      "outcome": "scheduled_and_alerted",
+      "observed_latency_ms": 1,
+      "detail": "Due timestamp stored, real Reminder alert appeared, and test reminder was marked complete through Tools."
+    },
+    {
+      "request": "Tools connection readiness",
+      "outcome": "verified",
+      "detail": "Music connected; Brave key not configured; Calendar/browser not connected; Remove key disabled. No new permission requested."
+    },
+    {
+      "request": "Read volume with native helper deliberately stopped",
+      "outcome": "deadline_and_recovery_passed",
+      "observed_latency_ms": 10014,
+      "detail": "Owned helper PID 48374 suspended; tool deadline reaped it and started PID 48397. Mimi rearmed without consent prompts; next volume read completed in 75 ms."
+    },
+    {
+      "request": "Repair Window Control grant and test Calculator controls",
+      "outcome": "grant_verified_and_actions_accepted",
+      "detail": "Old hash-bound Accessibility record replaced with current certificate requirement. Allowed after Refresh and full relaunch. Open 105 ms, minimize AX success 39 ms, close requested/pending 38 ms, quit 541 ms; Calculator process absent after cleanup. Show Desktop requires configured shortcut. See daily-tools-window-acceptance.json for observation limits."
+    }
+  ],
+  "permissions": "After Window Control repair: Microphone Allowed; Speech recognition Allowed; Window control Allowed. All retained after full relaunch; Mimi armed, blank command field, four saved recipes preserved.",
+  "media_consent": "Music authorized in installed app; Spotify not authorized. No current permission prompt.",
+  "as_of": "2026-10-22",
+  "connections": {
+    "music_authorized": true,
+    "spotify_authorized": false,
+    "calendar_authorized": false,
+    "brave_key_configured": false,
+    "browser_connected": false,
+    "keep_awake_enabled": false
+  }
+}

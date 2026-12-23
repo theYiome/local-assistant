@@ -1,0 +1,136 @@
+{
+  "date": "2026-10-21",
+  "app": "~/Applications/Local Assistant.app",
+  "method": "Samantha at 230 wpm says Mimi system info as a single synthesized utterance, played through speakers to actual microphone; installed UI and persisted result observed. No ambient recording saved.",
+  "continuous_phrase_runs": [
+    {
+      "id": "2998D5D5-B198-4853-A0D7-79735C73AC1D",
+      "phrase": "system info",
+      "route": "builtin",
+      "success": true,
+      "detail": "Version 27.2 (Build 26B118). 10 CPU cores, 16 GB memory. 91 applications discovered.",
+      "elapsed_ms": 7,
+      "at": 1792612673298
+    },
+    {
+      "id": "1EFC3905-2A33-4178-ACDB-0EFB5CB4865F",
+      "phrase": "system info",
+      "route": "builtin",
+      "success": true,
+      "detail": "Version 27.2 (Build 26B118). 10 CPU cores, 16 GB memory. 91 applications discovered.",
+      "elapsed_ms": 6,
+      "at": 1792612446868
+    },
+    {
+      "id": "8C78D64C-56D1-41EA-A0CF-8EAE470BB514",
+      "phrase": "system info",
+      "route": "builtin",
+      "success": true,
+      "detail": "Version 27.2 (Build 26B118). 10 CPU cores, 16 GB memory. 91 applications discovered.",
+      "elapsed_ms": 7,
+      "at": 1792611799302
+    }
+  ],
+  "permissions_before_upgrade": {
+    "microphone": "allowed",
+    "speech": "allowed",
+    "window_control": "denied"
+  },
+  "upgrade_retention": "passed for both changed app and changed native helper; automatically armed with retained microphone and speech grants",
+  "limitations": [
+    "Speaker-loopback sample does not establish human accuracy or general latency.",
+    "Action timing excludes speech capture and recognition."
+  ],
+  "signed_build_before_upgrade": {
+    "host": {
+      "cdhash": "dec9c622deccc298011cee06a8f4fae3790aae86",
+      "requirement": "identifier \"com.yiome.local-assistant\" and certificate root = H\"3bd20d10636d3e328557d8061a8e22152e12e732\""
+    },
+    "helper": {
+      "cdhash": "365d3b09141291fabf8faba78f49ef6c2cd3c5d1",
+      "requirement": "identifier \"com.yiome.local-assistant.helper\" and certificate root = H\"3bd20d10636d3e328557d8061a8e22152e12e732\""
+    }
+  },
+  "signed_build_after_upgrade": {
+    "host": {
+      "cdhash": "c6651397dec75bdcc653080e38a8fde78579bbee",
+      "requirement": "identifier \"com.yiome.local-assistant\" and certificate root = H\"3bd20d10636d3e328557d8061a8e22152e12e732\""
+    },
+    "helper": {
+      "cdhash": "365d3b09141291fabf8faba78f49ef6c2cd3c5d1",
+      "requirement": "identifier \"com.yiome.local-assistant.helper\" and certificate root = H\"3bd20d10636d3e328557d8061a8e22152e12e732\""
+    }
+  },
+  "host_upgrade_retention": {
+    "phase": "armed",
+    "microphone": "allowed",
+    "speech": "allowed",
+    "new_prompts_observed": false,
+    "window_control": "denied"
+  },
+  "quit_test_owned_pids": [
+    33660,
+    33666,
+    33975
+  ],
+  "quit_with_owned_model": {
+    "remaining_pids": [],
+    "passed": true
+  },
+  "final_signed_build": {
+    "host": {
+      "cdhash": "4206ed73140a74b9b0ba3cff021a35e33474ff06",
+      "requirement": "identifier \"com.yiome.local-assistant\" and certificate root = H\"3bd20d10636d3e328557d8061a8e22152e12e732\""
+    },
+    "helper": {
+      "cdhash": "50ebb7bc4ebbadae7ea81aed560b76cd1bf6cf10",
+      "requirement": "identifier \"com.yiome.local-assistant.helper\" and certificate root = H\"3bd20d10636d3e328557d8061a8e22152e12e732\""
+    }
+  },
+  "helper_upgrade_retention": {
+    "phase": "armed",
+    "microphone": "allowed",
+    "speech": "allowed",
+    "new_prompts_observed": false,
+    "window_control": "denied"
+  },
+  "controlled_fast_trial": {
+    "voice": "Samantha",
+    "rate_wpm": 270,
+    "phrase": "Mimi system info",
+    "wake_from_detected_speech_onset_ms": 307,
+    "note": "Measured by native diagnostic; onset is VAD recognition-request start, not keyword end or speaker latency.",
+    "command_result": "Initial 350 ms endpoint build missed/clipped the command; not a successful execution benchmark."
+  },
+  "fast_trial_investigation": {
+    "cues_disabled": "Command still missed; sound interference alone does not explain the result.",
+    "push_to_talk_same_file": "Scheduled 270 wpm sample transcribed Mimi system info correctly; manual capture fills input only.",
+    "adjustment": "Match push-to-talk recognition context and debounce VAD finalization for 120 ms; retain final-only dispatch.",
+    "confirmation_sounds_restored": true
+  },
+  "final_fast_trial": {
+    "rate_wpm": 270,
+    "voice": "Samantha",
+    "audio_duration_seconds": 0.973968,
+    "result": "completed via builtin system info after buffered final-only wake fallback",
+    "run_id": "2998D5D5-B198-4853-A0D7-79735C73AC1D",
+    "action_ms": 7,
+    "note": "One successful final-build trial, not a reliability or acoustic latency benchmark."
+  },
+  "successful_partial_trial": {
+    "rate_wpm": 230,
+    "wake_from_vad_request_start_ms": 394,
+    "recognition_finalization_ms": 26,
+    "action_ms": 6,
+    "run_id": "1EFC3905-2A33-4178-ACDB-0EFB5CB4865F"
+  },
+  "final_state": {
+    "phase": "armed",
+    "microphone": "allowed",
+    "speech": "allowed",
+    "window_control": "denied",
+    "confirmation_sounds": true,
+    "feedback_volume": 1.0,
+    "read_aloud": true
+  }
+}

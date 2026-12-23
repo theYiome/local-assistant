@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-20",
+  "playback_started": [
+    "wake",
+    "accepted",
+    "success",
+    "failure",
+    "attention"
+  ],
+  "requests_accepted": [
+    "wake",
+    "accepted",
+    "success",
+    "failure",
+    "attention"
+  ],
+  "microphone_used": false,
+  "note": "AVAudioPlayer accepted all five sounds; human audibility and preference are not established by this test."
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-20",
+  "app": "~/Applications/Local Assistant.app",
+  "method": "Installed release UI through CUA; playback state observed. No microphone capture or human naturalness rating.",
+  "settings": {
+    "speak_replies": true,
+    "voice_id": "com.apple.voice.premium.en-US.Ava",
+    "rate": 1.0,
+    "wake_phrase": "Mimi",
+    "feedback_volume": 1.0
+  },
+  "checks": {
+    "preview": "Requested successfully using installed Ava Premium.",
+    "automatic_model_answer": {
+      "text": "I can launch, quit apps, adjust volume or brightness, and check system info.",
+      "words": 13,
+      "model_elapsed_ms": 2631,
+      "playback": "Stop button appeared automatically; disappeared after natural completion."
+    },
+    "manual_replay": "Read reply aloud starts playback and shows Stop.",
+    "stop": "Clicked Stop during manual replay; Stop button disappeared.",
+    "capability_answer": "I can't list running apps yet.",
+    "action_result": {
+      "phrase": "system info",
+      "elapsed_ms": 5,
+      "status": "completed",
+      "playback": "Speech settings showed Speaking during automatic action-result playback."
+    },
+    "persistence": "Selected Ava Premium, 1.0x and read-aloud survived quit/relaunch.",
+    "packaging": "Deep signature/audio entitlement/hardened runtime checks passed."
+  },
+  "limitations": [
+    "Warm PCM generation timings are separate from acoustic speaker latency.",
+    "Naturalness is subjective and needs user listening.",
+    "This new ad-hoc build reports microphone/speech not requested; hands-free was not retested in this TTS acceptance pass.",
+    "No voice interruption during speech, portable TTS implementation, or long-run acceptance."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-20",
+  "installed_app": "~/Applications/Local Assistant.app",
+  "configuration": {
+    "enabled": true,
+    "wake_phrase": "Mimi or Lulu",
+    "sensitivity": 0.5,
+    "audio_feedback": true,
+    "feedback_volume": 0.45,
+    "input_device": ""
+  },
+  "installed_ui": "Mimi or Lulu - armed; Speech Recognition and Microphone Allowed",
+  "offline_acoustic": {
+    "required_passed": 74,
+    "required_total": 74,
+    "overall_passed": 76,
+    "overall_total": 78,
+    "known_miss": "One noisy Mimi fixture missed in both single-name and combined mode; stress cases diagnostic, --strict enforces all cases."
+  },
+  "speaker_to_microphone": "Mimi and Lulu synthesized trials did not reliably activate; no successful new-name live command claimed. Built-in mic/speakers selected; output unmuted at 50%.",
+  "human_voice": "User reported inconsistent activation, then selected Mimi only and reported idle Mimi fails while push-to-talk recognizes it consistently. This file describes the older Sherpa path; the replacement is documented in mimi-idle-investigation.md.",
+  "tests": {
+    "rust": 31,
+    "launcher": 2,
+    "native_transcript": 7,
+    "typescript": "passed",
+    "clippy": "passed",
+    "bundle_signature": "passed"
+  },
+  "installed_sha256": {
+    "local-assistant-desktop": "997d59a8802b84326c8c9871c114cb8eae50a026b69ef0fd4213128c7bcb2134",
+    "assistant-bridge": "70e9fa2106293ee73f564b9bd647392d2feba0d0d4da53bcfbbfc266537d9574"
+  }
+}

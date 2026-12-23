@@ -1,0 +1,85 @@
+{
+  "date" : "2026-10-20",
+  "note" : "PCM generation timings on this Mac, not acoustic speaker latency. Trial 0 is first use in this process, not a cold OS\/cache guarantee. Naturalness requires listening.",
+  "results" : [
+    {
+      "audio_seconds" : 2.7442176870748298,
+      "completed" : true,
+      "error" : null,
+      "file" : "output\/audio\/system-default-0.caf",
+      "first_buffer_ms" : 635.03396511077881,
+      "first_speech_ms" : 635.03396511077881,
+      "name" : "Samantha",
+      "quality" : 1,
+      "render_ms" : 674.01003837585449,
+      "trial" : 0,
+      "voice_id" : "com.apple.voice.compact.en-US.Samantha"
+    },
+    {
+      "audio_seconds" : 2.7442176870748298,
+      "completed" : true,
+      "error" : null,
+      "file" : "output\/audio\/system-default-1.caf",
+      "first_buffer_ms" : 7.146000862121582,
+      "first_speech_ms" : 7.146000862121582,
+      "name" : "Samantha",
+      "quality" : 1,
+      "render_ms" : 41.493058204650879,
+      "trial" : 1,
+      "voice_id" : "com.apple.voice.compact.en-US.Samantha"
+    },
+    {
+      "audio_seconds" : 3.2639999999999998,
+      "completed" : true,
+      "error" : null,
+      "file" : "output\/audio\/natural-us-0.caf",
+      "first_buffer_ms" : 748.04997444152832,
+      "first_speech_ms" : 748.04997444152832,
+      "name" : "Voice 7",
+      "quality" : 2,
+      "render_ms" : 1170.3090667724609,
+      "trial" : 0,
+      "voice_id" : "com.apple.siri.natural.en-US-F"
+    },
+    {
+      "audio_seconds" : 3.2639999999999998,
+      "completed" : true,
+      "error" : null,
+      "file" : "output\/audio\/natural-us-1.caf",
+      "first_buffer_ms" : 105.06796836853027,
+      "first_speech_ms" : 105.06796836853027,
+      "name" : "Voice 7",
+      "quality" : 2,
+      "render_ms" : 509.55891609191895,
+      "trial" : 1,
+      "voice_id" : "com.apple.siri.natural.en-US-F"
+    },
+    {
+      "audio_seconds" : 2.5565625000000001,
+      "completed" : true,
+      "error" : null,
+      "file" : "output\/audio\/natural-uk-0.caf",
+      "first_buffer_ms" : 334.79607105255127,
+      "first_speech_ms" : 334.79607105255127,
+      "name" : "Voice 2",
+      "quality" : 2,
+      "render_ms" : 686.94603443145752,
+      "trial" : 0,
+      "voice_id" : "com.apple.siri.natural.Arthur"
+    },
+    {
+      "audio_seconds" : 2.5565625000000001,
+      "completed" : true,
+      "error" : null,
+      "file" : "output\/audio\/natural-uk-1.caf",
+      "first_buffer_ms" : 76.347947120666504,
+      "first_speech_ms" : 76.347947120666504,
+      "name" : "Voice 2",
+      "quality" : 2,
+      "render_ms" : 421.09799385070801,
+      "trial" : 1,
+      "voice_id" : "com.apple.siri.natural.Arthur"
+    }
+  ],
+  "text" : "Music is open. What would you like to play?"
+}

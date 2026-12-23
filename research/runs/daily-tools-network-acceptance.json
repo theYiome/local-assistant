@@ -1,0 +1,49 @@
+{
+  "live_network_results": [
+    {
+      "request_id": "weather",
+      "status": "failed",
+      "detail": "Several places match: [city], Poland; [city], Ukraine; [city], Poland. Specify country/region.",
+      "data": {},
+      "observed_at": "2026-10-21T20:31:42.978090+00:00",
+      "verification": "not_completed",
+      "sources": []
+    },
+    {
+      "request_id": "rates",
+      "status": "completed",
+      "detail": "1 EUR = 4.3641 PLN, NBP reference rate dated 2026-10-21.",
+      "data": {
+        "table": "A",
+        "currency": "euro",
+        "code": "EUR",
+        "rates": [
+          {
+            "no": "205/A/NBP/2026",
+            "effectiveDate": "2026-10-21",
+            "mid": 4.3641
+          }
+        ]
+      },
+      "observed_at": "2026-10-21T20:31:43.078646+00:00",
+      "verification": "dated_reference_rate_not_retail_quote",
+      "sources": [
+        {
+          "id": "8a93bdd9-4ec5-4b09-a12d-94b7bc556dfb",
+          "title": "NBP reference rate",
+          "url": "https://api.nbp.pl/api/exchangerates/rates/a/EUR/?format=json"
+        }
+      ]
+    },
+    {
+      "request_id": "no-key",
+      "status": "failed",
+      "detail": "Add a Brave Search API key in Tools settings. No search was sent.",
+      "data": {},
+      "observed_at": "2026-10-21T20:31:43.078859+00:00",
+      "verification": "not_completed",
+      "sources": []
+    }
+  ],
+  "search_account_tested": false
+}

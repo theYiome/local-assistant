@@ -1,0 +1,925 @@
+{
+  "as_of": "2026-10-22",
+  "registered_daily_tools": 82,
+  "existing_actions": 8,
+  "total_runtime_operations": 90,
+  "proposed_catalogue_coverage": [
+    {
+      "id": "capabilities.list",
+      "category": "discovery",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "tool.find",
+      "category": "discovery",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "tool.describe",
+      "category": "discovery",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "permissions.status",
+      "category": "discovery",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "connections.status",
+      "category": "discovery",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "discovery.refresh",
+      "category": "discovery",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "app.open",
+      "category": "apps",
+      "implementation": "existing_native_action",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "app.quit",
+      "category": "apps",
+      "implementation": "existing_native_action",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "app.running.list",
+      "category": "apps",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "app.active.get",
+      "category": "apps",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "app.focus",
+      "category": "apps",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "app.stats.get",
+      "category": "apps",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "window.list",
+      "category": "windows",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "window.focus",
+      "category": "windows",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "window.close",
+      "category": "windows",
+      "implementation": "existing_native_action",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "window.minimize",
+      "category": "windows",
+      "implementation": "existing_native_action",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "window.restore",
+      "category": "windows",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "window.layout.set",
+      "category": "windows",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "desktop.reveal",
+      "category": "windows",
+      "implementation": "existing_native_action",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "workspace.switch",
+      "category": "windows",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "audio.volume.get",
+      "category": "audio",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "audio.volume.set",
+      "category": "audio",
+      "implementation": "existing_native_action",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "audio.volume.adjust",
+      "category": "audio",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "audio.mute.set",
+      "category": "audio",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "audio.devices.list",
+      "category": "audio",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "audio.output.select",
+      "category": "audio",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "media.players.list",
+      "category": "media",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "media.state.get",
+      "category": "media",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "media.play",
+      "category": "media",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "media.pause",
+      "category": "media",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "media.next",
+      "category": "media",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "media.previous",
+      "category": "media",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "media.stop",
+      "category": "media",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "media.seek",
+      "category": "media",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "media.mode.set",
+      "category": "media",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "media.catalog.search",
+      "category": "media",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "media.item.play",
+      "category": "media",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "media.queue.get",
+      "category": "media",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "media.queue.add",
+      "category": "media",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "system.info",
+      "category": "system",
+      "implementation": "existing_native_action",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "display.list",
+      "category": "system",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "display.brightness.get",
+      "category": "system",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "display.brightness.set",
+      "category": "system",
+      "implementation": "existing_native_action",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "display.brightness.adjust",
+      "category": "system",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "system.health.get",
+      "category": "system",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "network.status.get",
+      "category": "system",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "system.lock",
+      "category": "system",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "system.sleep",
+      "category": "system",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "system.keep_awake.set",
+      "category": "system",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "system.power.request",
+      "category": "system",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "assistant.stop",
+      "category": "assistant",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "assistant.speech.replay",
+      "category": "assistant",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "assistant.listening.set",
+      "category": "assistant",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "assistant.status.get",
+      "category": "assistant",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "assistant.help",
+      "category": "assistant",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "notification.show",
+      "category": "assistant",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "time.get",
+      "category": "time",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "timer.create",
+      "category": "time",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "timer.list",
+      "category": "time",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "timer.control",
+      "category": "time",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "alarm.schedule",
+      "category": "time",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "alarm.cancel",
+      "category": "time",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "reminder.create",
+      "category": "time",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "reminder.list",
+      "category": "time",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "reminder.complete",
+      "category": "time",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "note.create",
+      "category": "notes",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "note.search",
+      "category": "notes",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "note.read",
+      "category": "notes",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "note.append",
+      "category": "notes",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "task.add",
+      "category": "notes",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "task.list",
+      "category": "notes",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "task.complete",
+      "category": "notes",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "list.item.update",
+      "category": "notes",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "calendar.list",
+      "category": "calendar",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "calendar.agenda",
+      "category": "calendar",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "calendar.freebusy",
+      "category": "calendar",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "calendar.event.prepare",
+      "category": "calendar",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "calendar.event.commit",
+      "category": "calendar",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "file.search",
+      "category": "files",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "file.metadata",
+      "category": "files",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "file.read",
+      "category": "files",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "file.open",
+      "category": "files",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "file.reveal",
+      "category": "files",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "file.create",
+      "category": "files",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "file.move",
+      "category": "files",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "file.trash",
+      "category": "files",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "folder.create",
+      "category": "files",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "document.extract",
+      "category": "files",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "selection.get",
+      "category": "selection",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "clipboard.read",
+      "category": "selection",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "clipboard.write",
+      "category": "selection",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "text.transform",
+      "category": "selection",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "browser.tabs.list",
+      "category": "browser",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "browser.tab.current",
+      "category": "browser",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "browser.page.read",
+      "category": "browser",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "browser.page.find",
+      "category": "browser",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "browser.tab.open",
+      "category": "browser",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "browser.tab.focus",
+      "category": "browser",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "browser.tab.close",
+      "category": "browser",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "browser.bookmark.save",
+      "category": "browser",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "browser.media.control",
+      "category": "browser",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "web.research",
+      "category": "web",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "web.source.read",
+      "category": "web",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "web.search.raw",
+      "category": "web",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "web.fetch.public",
+      "category": "web",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "weather.forecast",
+      "category": "web",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "news.brief",
+      "category": "web",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "currency.reference",
+      "category": "web",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "calculate",
+      "category": "web",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "units.convert",
+      "category": "web",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "places.search",
+      "category": "web",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "route.get",
+      "category": "web",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "transit.departures",
+      "category": "web",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "contact.find",
+      "category": "communication",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "mail.search",
+      "category": "communication",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "mail.thread.read",
+      "category": "communication",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "mail.draft.create",
+      "category": "communication",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "mail.send",
+      "category": "communication",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "message.thread.read",
+      "category": "communication",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "message.draft.prepare",
+      "category": "communication",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "message.send",
+      "category": "communication",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "screen.capture",
+      "category": "ui",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "ui.inspect",
+      "category": "ui",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "ui.invoke",
+      "category": "ui",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "ui.text.set",
+      "category": "ui",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "ui.hotkey",
+      "category": "ui",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "home.entities.list",
+      "category": "home",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "home.state.get",
+      "category": "home",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "home.light.set",
+      "category": "home",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "home.scene.activate",
+      "category": "home",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "home.climate.set",
+      "category": "home",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "home.media.control",
+      "category": "home",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "memory.search",
+      "category": "learning",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "memory.remember",
+      "category": "learning",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "memory.forget",
+      "category": "learning",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "routine.find",
+      "category": "learning",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "routine.prepare",
+      "category": "learning",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "routine.commit",
+      "category": "learning",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "routine.run",
+      "category": "learning",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "routine.disable",
+      "category": "learning",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "history.inspect",
+      "category": "learning",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "schedule.create",
+      "category": "automation",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "schedule.list",
+      "category": "automation",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "schedule.cancel",
+      "category": "automation",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "watch.create",
+      "category": "automation",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "watch.list",
+      "category": "automation",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "watch.cancel",
+      "category": "automation",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "daily.brief",
+      "category": "automation",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "shortcut.list",
+      "category": "integration",
+      "implementation": "implemented_contract_and_adapter",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "shortcut.run",
+      "category": "integration",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "integration.tools.list",
+      "category": "integration",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    },
+    {
+      "id": "integration.invoke",
+      "category": "integration",
+      "implementation": "backlog",
+      "notes": "Implementation is not equivalent to per-provider live acceptance."
+    }
+  ],
+  "extra_runtime_operations": [
+    "file.roots.list"
+  ],
+  "implemented_catalogue_ids": 89,
+  "backlog_catalogue_ids": 63
+}

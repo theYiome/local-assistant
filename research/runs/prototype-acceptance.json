@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-20",
+  "rust_tests_passed": 18,
+  "ui_typecheck": "passed",
+  "ui_build": "passed",
+  "clippy_warnings_denied": "passed",
+  "native_ui_checks": {
+    "system_info_ms": 1,
+    "calculator_open_ms": 163,
+    "calculator_normal_quit_ms": 538,
+    "manual_teach_and_learn": "passed",
+    "replay_after_process_restart_ms": 1,
+    "saved_recipe_phrase": "check my computer",
+    "saved_recipe_replays": 2,
+    "close_hides_without_exiting": "passed",
+    "reopen_preserves_session": "passed",
+    "release_uses_bundled_helper": "passed",
+    "adhoc_signature_deep_strict_verification": "passed"
+  },
+  "not_live_verified": [
+    "audible TTS output",
+    "cloud planner with API key",
+    "Show Desktop",
+    "volume and brightness writes",
+    "24-hour reliability",
+    "Windows/Linux adapters",
+    "window-close behavior with unsaved-work dialogs"
+  ],
+  "microphone_follow_up": {
+    "cause": "Hardened-runtime host missing audio-input entitlement; confirmed in macOS TCC log",
+    "fix": "Audio-input entitlement on host and helper, preserved hardened runtime, actual permission status UI",
+    "signed_bundle_regression_check": "passed",
+    "user_approved_permissions": true,
+    "live_transcript": "Hello how are you doing",
+    "microphone": "authorized",
+    "speech": "authorized",
+    "window_control": "authorized"
+  },
+  "interface_follow_up": {
+    "theme": "dark only, including native title bar",
+    "removed": "Promotional headings, taglines, overview cards and learning explainer",
+    "visual_check": "passed in native release app"
+  },
+  "window_control_follow_up": {
+    "cause": "Accessibility record required the old debug code signature",
+    "repair": "App-scoped Accessibility reset and re-add of the release bundle after user authentication",
+    "permissions": {
+      "microphone": "authorized",
+      "speech": "authorized",
+      "window_control": "authorized"
+    },
+    "minimize_calculator_ms": 8,
+    "development_identity": "com.yiome.local-assistant.dev",
+    "launcher_regression_tests_passed": 2,
+    "actual_debug_bundle_identity_verified": true,
+    "release_binary_unchanged": true
+  }
+}

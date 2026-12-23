@@ -1,0 +1,21 @@
+{
+  "name": "local-assistant",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.7.0",
+  "scripts": {
+    "dev": "node scripts/desktop.mjs dev",
+    "build": "node scripts/desktop.mjs build",
+    "build:ui": "pnpm --filter @local-assistant/desktop build",
+    "test": "node scripts/desktop.mjs test",
+    "native": "node scripts/build-native.mjs",
+    "signing:setup": "python3 scripts/setup-local-signing.py",
+    "models:setup": "node scripts/local-model.mjs setup",
+    "models:start": "node scripts/local-model.mjs start",
+    "models:status": "node scripts/local-model.mjs status",
+    "test:voice": "node scripts/test-voice.mjs"
+  },
+  "devDependencies": {
+    "prettier": "^3.9.10"
+  }
+}

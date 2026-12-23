@@ -1,0 +1,1000 @@
+{
+  "kind": "Sherpa reference-only characterization; Mimi now uses VAD-gated Apple speech in the app, not measured by this test",
+  "date": "2026-10-20",
+  "threshold": 0.25,
+  "passed": 76,
+  "total": 78,
+  "required_passed": 74,
+  "required_total": 74,
+  "keywords_score": 1.5,
+  "results": [
+    {
+      "duration_seconds": 3.3595625,
+      "file": "Samantha-150-Mimi.wav",
+      "max_chunk_ms": 3.9119720458984375,
+      "phrase": "Mimi",
+      "processing_seconds": 0.03865396976470947,
+      "vad_speech_chunks": 58,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.3595625,
+      "file": "Samantha-150-Mimi.wav",
+      "max_chunk_ms": 3.8039684295654297,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.03865396976470947,
+      "vad_speech_chunks": 58,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.497625,
+      "file": "Samantha-150-Lulu.wav",
+      "max_chunk_ms": 3.641963005065918,
+      "phrase": "Lulu",
+      "processing_seconds": 0.039131999015808105,
+      "vad_speech_chunks": 62,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.497625,
+      "file": "Samantha-150-Lulu.wav",
+      "max_chunk_ms": 3.6829710006713867,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.03870701789855957,
+      "vad_speech_chunks": 62,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.0730625,
+      "file": "Samantha-190-Mimi.wav",
+      "max_chunk_ms": 3.6770105361938477,
+      "phrase": "Mimi",
+      "processing_seconds": 0.034583091735839844,
+      "vad_speech_chunks": 50,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.0730625,
+      "file": "Samantha-190-Mimi.wav",
+      "max_chunk_ms": 3.704071044921875,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.03509092330932617,
+      "vad_speech_chunks": 50,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.188875,
+      "file": "Samantha-190-Lulu.wav",
+      "max_chunk_ms": 3.764033317565918,
+      "phrase": "Lulu",
+      "processing_seconds": 0.035433053970336914,
+      "vad_speech_chunks": 53,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.188875,
+      "file": "Samantha-190-Lulu.wav",
+      "max_chunk_ms": 3.8199424743652344,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.03552401065826416,
+      "vad_speech_chunks": 53,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 2.8780625,
+      "file": "Samantha-230-Mimi.wav",
+      "max_chunk_ms": 3.7440061569213867,
+      "phrase": "Mimi",
+      "processing_seconds": 0.03174006938934326,
+      "vad_speech_chunks": 45,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 2.8780625,
+      "file": "Samantha-230-Mimi.wav",
+      "max_chunk_ms": 3.7709474563598633,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.03146195411682129,
+      "vad_speech_chunks": 45,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 2.9706875,
+      "file": "Samantha-230-Lulu.wav",
+      "max_chunk_ms": 3.587961196899414,
+      "phrase": "Lulu",
+      "processing_seconds": 0.03164494037628174,
+      "vad_speech_chunks": 48,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 2.9706875,
+      "file": "Samantha-230-Lulu.wav",
+      "max_chunk_ms": 3.668069839477539,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.031886935234069824,
+      "vad_speech_chunks": 48,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.4638125,
+      "file": "Daniel-150-Mimi.wav",
+      "max_chunk_ms": 3.672957420349121,
+      "phrase": "Mimi",
+      "processing_seconds": 0.03848898410797119,
+      "vad_speech_chunks": 62,
+      "wake_positions_seconds": [
+        1.44
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.4638125,
+      "file": "Daniel-150-Mimi.wav",
+      "max_chunk_ms": 3.7659406661987305,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.039453983306884766,
+      "vad_speech_chunks": 62,
+      "wake_positions_seconds": [
+        1.44
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.51025,
+      "file": "Daniel-150-Lulu.wav",
+      "max_chunk_ms": 3.9609670639038086,
+      "phrase": "Lulu",
+      "processing_seconds": 0.03934895992279053,
+      "vad_speech_chunks": 63,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.51025,
+      "file": "Daniel-150-Lulu.wav",
+      "max_chunk_ms": 3.9229393005371094,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.039196014404296875,
+      "vad_speech_chunks": 63,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.1636875,
+      "file": "Daniel-190-Mimi.wav",
+      "max_chunk_ms": 3.708004951477051,
+      "phrase": "Mimi",
+      "processing_seconds": 0.034918904304504395,
+      "vad_speech_chunks": 53,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.1636875,
+      "file": "Daniel-190-Mimi.wav",
+      "max_chunk_ms": 3.7060976028442383,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.03502798080444336,
+      "vad_speech_chunks": 53,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.19875,
+      "file": "Daniel-190-Lulu.wav",
+      "max_chunk_ms": 3.733992576599121,
+      "phrase": "Lulu",
+      "processing_seconds": 0.035211920738220215,
+      "vad_speech_chunks": 54,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.19875,
+      "file": "Daniel-190-Lulu.wav",
+      "max_chunk_ms": 3.68499755859375,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.034990906715393066,
+      "vad_speech_chunks": 54,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 2.956,
+      "file": "Daniel-230-Mimi.wav",
+      "max_chunk_ms": 3.6830902099609375,
+      "phrase": "Mimi",
+      "processing_seconds": 0.0321660041809082,
+      "vad_speech_chunks": 47,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 2.956,
+      "file": "Daniel-230-Mimi.wav",
+      "max_chunk_ms": 3.7479400634765625,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.03202998638153076,
+      "vad_speech_chunks": 47,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 2.9793125,
+      "file": "Daniel-230-Lulu.wav",
+      "max_chunk_ms": 3.8520097732543945,
+      "phrase": "Lulu",
+      "processing_seconds": 0.03225398063659668,
+      "vad_speech_chunks": 48,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 2.9793125,
+      "file": "Daniel-230-Lulu.wav",
+      "max_chunk_ms": 3.65293025970459,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.032348036766052246,
+      "vad_speech_chunks": 48,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.3773125,
+      "file": "negative-0.wav",
+      "max_chunk_ms": 3.6519765853881836,
+      "phrase": "Mimi",
+      "processing_seconds": 0.05009603500366211,
+      "vad_speech_chunks": 89,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.3773125,
+      "file": "negative-0.wav",
+      "max_chunk_ms": 3.693103790283203,
+      "phrase": "Lulu",
+      "processing_seconds": 0.04954707622528076,
+      "vad_speech_chunks": 89,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.3773125,
+      "file": "negative-0.wav",
+      "max_chunk_ms": 3.787994384765625,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.049404025077819824,
+      "vad_speech_chunks": 89,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.182375,
+      "file": "negative-1.wav",
+      "max_chunk_ms": 3.6879777908325195,
+      "phrase": "Mimi",
+      "processing_seconds": 0.04583299160003662,
+      "vad_speech_chunks": 84,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.182375,
+      "file": "negative-1.wav",
+      "max_chunk_ms": 3.837108612060547,
+      "phrase": "Lulu",
+      "processing_seconds": 0.04586899280548096,
+      "vad_speech_chunks": 84,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.182375,
+      "file": "negative-1.wav",
+      "max_chunk_ms": 3.648042678833008,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.046183109283447266,
+      "vad_speech_chunks": 84,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.114625,
+      "file": "negative-2.wav",
+      "max_chunk_ms": 3.690004348754883,
+      "phrase": "Mimi",
+      "processing_seconds": 0.0458829402923584,
+      "vad_speech_chunks": 82,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.114625,
+      "file": "negative-2.wav",
+      "max_chunk_ms": 3.721952438354492,
+      "phrase": "Lulu",
+      "processing_seconds": 0.04654097557067871,
+      "vad_speech_chunks": 82,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.114625,
+      "file": "negative-2.wav",
+      "max_chunk_ms": 3.7109851837158203,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.04614901542663574,
+      "vad_speech_chunks": 82,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.7668125,
+      "file": "negative-3.wav",
+      "max_chunk_ms": 3.7469863891601562,
+      "phrase": "Mimi",
+      "processing_seconds": 0.042215943336486816,
+      "vad_speech_chunks": 71,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.7668125,
+      "file": "negative-3.wav",
+      "max_chunk_ms": 3.6960840225219727,
+      "phrase": "Lulu",
+      "processing_seconds": 0.04224801063537598,
+      "vad_speech_chunks": 71,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.7668125,
+      "file": "negative-3.wav",
+      "max_chunk_ms": 3.771066665649414,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.04237997531890869,
+      "vad_speech_chunks": 71,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.140875,
+      "file": "negative-4.wav",
+      "max_chunk_ms": 3.720998764038086,
+      "phrase": "Mimi",
+      "processing_seconds": 0.04629790782928467,
+      "vad_speech_chunks": 80,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.140875,
+      "file": "negative-4.wav",
+      "max_chunk_ms": 3.708004951477051,
+      "phrase": "Lulu",
+      "processing_seconds": 0.046227097511291504,
+      "vad_speech_chunks": 80,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.140875,
+      "file": "negative-4.wav",
+      "max_chunk_ms": 3.708004951477051,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.04654204845428467,
+      "vad_speech_chunks": 80,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.64325,
+      "file": "negative-5.wav",
+      "max_chunk_ms": 3.771066665649414,
+      "phrase": "Mimi",
+      "processing_seconds": 0.05335104465484619,
+      "vad_speech_chunks": 99,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.64325,
+      "file": "negative-5.wav",
+      "max_chunk_ms": 3.7050247192382812,
+      "phrase": "Lulu",
+      "processing_seconds": 0.053254008293151855,
+      "vad_speech_chunks": 99,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.64325,
+      "file": "negative-5.wav",
+      "max_chunk_ms": 3.751993179321289,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.05338406562805176,
+      "vad_speech_chunks": 99,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.8875625,
+      "file": "negative-6.wav",
+      "max_chunk_ms": 3.679990768432617,
+      "phrase": "Mimi",
+      "processing_seconds": 0.042727112770080566,
+      "vad_speech_chunks": 75,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.8875625,
+      "file": "negative-6.wav",
+      "max_chunk_ms": 3.773927688598633,
+      "phrase": "Lulu",
+      "processing_seconds": 0.042611002922058105,
+      "vad_speech_chunks": 75,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.8875625,
+      "file": "negative-6.wav",
+      "max_chunk_ms": 3.8080215454101562,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.04287707805633545,
+      "vad_speech_chunks": 75,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.9501875,
+      "file": "negative-7.wav",
+      "max_chunk_ms": 3.7609338760375977,
+      "phrase": "Mimi",
+      "processing_seconds": 0.043362975120544434,
+      "vad_speech_chunks": 77,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.9501875,
+      "file": "negative-7.wav",
+      "max_chunk_ms": 3.9960145950317383,
+      "phrase": "Lulu",
+      "processing_seconds": 0.04335606098175049,
+      "vad_speech_chunks": 77,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.9501875,
+      "file": "negative-7.wav",
+      "max_chunk_ms": 3.6809444427490234,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.0428469181060791,
+      "vad_speech_chunks": 77,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.853,
+      "file": "negative-8.wav",
+      "max_chunk_ms": 3.690958023071289,
+      "phrase": "Mimi",
+      "processing_seconds": 0.04223799705505371,
+      "vad_speech_chunks": 74,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.853,
+      "file": "negative-8.wav",
+      "max_chunk_ms": 3.703951835632324,
+      "phrase": "Lulu",
+      "processing_seconds": 0.042474985122680664,
+      "vad_speech_chunks": 74,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.853,
+      "file": "negative-8.wav",
+      "max_chunk_ms": 3.680109977722168,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.042376041412353516,
+      "vad_speech_chunks": 74,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.4219375,
+      "file": "negative-9.wav",
+      "max_chunk_ms": 3.715038299560547,
+      "phrase": "Mimi",
+      "processing_seconds": 0.049330949783325195,
+      "vad_speech_chunks": 91,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.4219375,
+      "file": "negative-9.wav",
+      "max_chunk_ms": 3.6219358444213867,
+      "phrase": "Lulu",
+      "processing_seconds": 0.04970192909240723,
+      "vad_speech_chunks": 91,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 4.4219375,
+      "file": "negative-9.wav",
+      "max_chunk_ms": 3.7440061569213867,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.05030190944671631,
+      "vad_speech_chunks": 91,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.08325,
+      "file": "negative-10.wav",
+      "max_chunk_ms": 3.723025321960449,
+      "phrase": "Mimi",
+      "processing_seconds": 0.03535103797912598,
+      "vad_speech_chunks": 50,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.08325,
+      "file": "negative-10.wav",
+      "max_chunk_ms": 3.735065460205078,
+      "phrase": "Lulu",
+      "processing_seconds": 0.03502094745635986,
+      "vad_speech_chunks": 50,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.08325,
+      "file": "negative-10.wav",
+      "max_chunk_ms": 3.7900209426879883,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.0351870059967041,
+      "vad_speech_chunks": 50,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.3135,
+      "file": "negative-11.wav",
+      "max_chunk_ms": 3.7020444869995117,
+      "phrase": "Mimi",
+      "processing_seconds": 0.03538501262664795,
+      "vad_speech_chunks": 57,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.3135,
+      "file": "negative-11.wav",
+      "max_chunk_ms": 3.7679672241210938,
+      "phrase": "Lulu",
+      "processing_seconds": 0.0355830192565918,
+      "vad_speech_chunks": 57,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.3135,
+      "file": "negative-11.wav",
+      "max_chunk_ms": 3.805994987487793,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.03530299663543701,
+      "vad_speech_chunks": 57,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.497375,
+      "file": "negative-12.wav",
+      "max_chunk_ms": 3.970980644226074,
+      "phrase": "Mimi",
+      "processing_seconds": 0.039463043212890625,
+      "vad_speech_chunks": 63,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.497375,
+      "file": "negative-12.wav",
+      "max_chunk_ms": 3.891110420227051,
+      "phrase": "Lulu",
+      "processing_seconds": 0.03918802738189697,
+      "vad_speech_chunks": 63,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.497375,
+      "file": "negative-12.wav",
+      "max_chunk_ms": 4.00996208190918,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.03920102119445801,
+      "vad_speech_chunks": 63,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 2.86275,
+      "file": "negative-13.wav",
+      "max_chunk_ms": 3.755927085876465,
+      "phrase": "Mimi",
+      "processing_seconds": 0.03145599365234375,
+      "vad_speech_chunks": 43,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 2.86275,
+      "file": "negative-13.wav",
+      "max_chunk_ms": 3.702998161315918,
+      "phrase": "Lulu",
+      "processing_seconds": 0.03154194355010986,
+      "vad_speech_chunks": 43,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 2.86275,
+      "file": "negative-13.wav",
+      "max_chunk_ms": 3.8640499114990234,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.03171110153198242,
+      "vad_speech_chunks": 43,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.5625,
+      "file": "negative-14.wav",
+      "max_chunk_ms": 3.80706787109375,
+      "phrase": "Mimi",
+      "processing_seconds": 0.0390850305557251,
+      "vad_speech_chunks": 65,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.5625,
+      "file": "negative-14.wav",
+      "max_chunk_ms": 3.7369728088378906,
+      "phrase": "Lulu",
+      "processing_seconds": 0.03902292251586914,
+      "vad_speech_chunks": 65,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.5625,
+      "file": "negative-14.wav",
+      "max_chunk_ms": 3.679990768432617,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.03894305229187012,
+      "vad_speech_chunks": 65,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.864375,
+      "file": "negative-15.wav",
+      "max_chunk_ms": 3.8099288940429688,
+      "phrase": "Mimi",
+      "processing_seconds": 0.04302394390106201,
+      "vad_speech_chunks": 75,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.864375,
+      "file": "negative-15.wav",
+      "max_chunk_ms": 3.799915313720703,
+      "phrase": "Lulu",
+      "processing_seconds": 0.042976975440979004,
+      "vad_speech_chunks": 75,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.864375,
+      "file": "negative-15.wav",
+      "max_chunk_ms": 3.674030303955078,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.04311203956604004,
+      "vad_speech_chunks": 75,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.4778125,
+      "file": "noise-Mimi.wav",
+      "max_chunk_ms": 3.8030147552490234,
+      "phrase": "Mimi",
+      "processing_seconds": 0.0392230749130249,
+      "vad_speech_chunks": 67,
+      "wake_positions_seconds": [],
+      "expected": 1,
+      "passed": false,
+      "required": false
+    },
+    {
+      "duration_seconds": 3.4778125,
+      "file": "noise-Mimi.wav",
+      "max_chunk_ms": 3.769993782043457,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.0391310453414917,
+      "vad_speech_chunks": 67,
+      "wake_positions_seconds": [],
+      "expected": 1,
+      "passed": false,
+      "required": false
+    },
+    {
+      "duration_seconds": 3.605375,
+      "file": "noise-Lulu.wav",
+      "max_chunk_ms": 3.734111785888672,
+      "phrase": "Lulu",
+      "processing_seconds": 0.03952896595001221,
+      "vad_speech_chunks": 70,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": false
+    },
+    {
+      "duration_seconds": 3.605375,
+      "file": "noise-Lulu.wav",
+      "max_chunk_ms": 3.6630630493164062,
+      "phrase": "Mimi or Lulu",
+      "processing_seconds": 0.039129018783569336,
+      "vad_speech_chunks": 70,
+      "wake_positions_seconds": [
+        1.12
+      ],
+      "expected": 1,
+      "passed": true,
+      "required": false
+    },
+    {
+      "duration_seconds": 3.0730625,
+      "file": "Samantha-190-Mimi.wav",
+      "max_chunk_ms": 3.7119388580322266,
+      "phrase": "Lulu",
+      "processing_seconds": 0.03495597839355469,
+      "vad_speech_chunks": 50,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    },
+    {
+      "duration_seconds": 3.188875,
+      "file": "Samantha-190-Lulu.wav",
+      "max_chunk_ms": 3.699064254760742,
+      "phrase": "Mimi",
+      "processing_seconds": 0.035302042961120605,
+      "vad_speech_chunks": 53,
+      "wake_positions_seconds": [],
+      "expected": 0,
+      "passed": true,
+      "required": true
+    }
+  ]
+}
